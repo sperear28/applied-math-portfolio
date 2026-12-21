@@ -1,0 +1,1502 @@
+Tipo de Empleado,Nombre,Apellidos,Número Empleado,Fecha de contratación,Antigüedad,Vacaciones por ley,Vacaciones por tipo de empleado,Días de vacaciones usados
+Sindicalizado,John Mill,Ackerman Rose,15978,04-08-1998,27,30,5,0
+Sindicalizado,Hugo Alejandro,Aguilar Santoyo,47800,21-02-2026,0,0,0,0
+Sindicalizado,Alfonso,Arias Tena,66434,24-02-2003,23,28,5,0
+Sindicalizado,Paulina,Arredondo Fitz,15948,15-03-1988,38,32,5,0
+Sindicalizado,Rebeca,Ballesteros Corona,44021,03-06-2008,17,26,5,0
+Sindicalizado,Alejandra Edith,Betancourt Castro,79824,05-10-1986,39,32,5,0
+Sindicalizado,Maria Selene,Briseño Ordaz,14082,09-10-2015,10,22,5,0
+Sindicalizado,Mildred Veronica,Caballero Peña,99452,18-08-1993,32,32,5,0
+Sindicalizado,Alejandro,Cabrera Romano,26734,28-06-2003,22,28,5,0
+Sindicalizado,Juana Leticia,Cano Soriano,36582,01-12-2015,10,22,5,0
+Sindicalizado,Hilda Virginia,Careaga Covarrubias,49093,25-02-2025,1,12,5,0
+Sindicalizado,Olga,Carranco Gonzalez,50944,20-06-2014,11,24,5,0
+Sindicalizado,Graciela,Cazares Hernandez,72889,11-08-1998,27,30,5,0
+Sindicalizado,Ruben Dimitrio,Cervantes Cruz,64845,18-04-2014,12,24,5,0
+Sindicalizado,Jessica,Colin Martinez,92806,10-12-2018,7,22,5,0
+Sindicalizado,Sandra Paola,Contreras Persino,70439,10-09-2020,5,20,5,0
+Sindicalizado,Fernando,Cordero Hortube,91710,20-11-2012,13,24,5,0
+Sindicalizado,Francisco Javier,Cruz Chavez,75643,07-04-2025,1,12,5,0
+Sindicalizado,Vania,De La Vega Shiota Gonzalez,37300,10-06-2011,14,24,5,0
+Sindicalizado,Arturo Eli,España Garcia,76643,05-03-2015,11,24,5,0
+Sindicalizado,Luis Angel,Estrada Olivares,29299,23-01-2001,25,28,5,0
+Sindicalizado,Victor Alfonso,Fonseca Gonzalez,94311,20-06-2019,6,22,5,0
+Sindicalizado,Maria Fernanda,Galeana Berber,35231,12-09-2025,0,0,0,0
+Sindicalizado,Adriana,Garcia Diaz,24272,22-12-2023,2,14,5,0
+Sindicalizado,Alicia Adelaida,Giron Gonzalez,46547,17-03-2008,18,26,5,0
+Sindicalizado,Adrian,Gomez Chavez,39851,21-04-1988,38,32,5,0
+Sindicalizado,Ileana,Goycoolea Valencia,92927,26-08-2017,8,22,5,0
+Sindicalizado,Francisco,Hernandez Aviles,56352,05-08-1989,36,32,5,0
+Sindicalizado,Karen Yatzil,Hernandez Barron,97123,02-07-1993,32,32,5,0
+Sindicalizado,Erick Aaron,Jimenez Rodriguez,26653,30-10-1990,35,32,5,0
+Sindicalizado,Norma Yolanda,Landeros Valverde,31917,11-03-2021,5,20,5,0
+Sindicalizado,Ma Luz,Lanuza Ruiz,44787,09-06-1992,33,32,5,0
+Sindicalizado,Miguel Armando,Lopez Leyva,52240,27-07-1993,32,32,5,0
+Sindicalizado,Aurora Esperanza,Lopez Lopez,32157,05-01-2000,26,30,5,0
+Sindicalizado,Rosa Maria,Lopez Montaño,37479,11-04-1985,41,32,5,0
+Sindicalizado,Jorge Alberto,Lopez Ochoa,31251,25-02-2022,4,18,5,0
+Sindicalizado,Fiorella,Mancini ,28151,17-10-2017,8,22,5,0
+Sindicalizado,Mario,Martinez Salgado,73700,09-02-2015,11,24,5,0
+Sindicalizado,Jose Luis,Maya Cruz,88796,07-09-2014,11,24,5,0
+Sindicalizado,Lizeth Maria Teresa,Medecigo Luna,48341,08-08-2000,25,28,5,0
+Sindicalizado,Rosalba,Mejia Albarran,68375,01-03-2018,8,22,5,0
+Sindicalizado,Gerardo Jhovvany,Mendoza Luna,19838,15-07-2002,23,28,5,0
+Sindicalizado,Moises,Meneses Romero,53653,10-05-2001,25,28,5,0
+Sindicalizado,Jesus Ricardo,Miranda Medina,48094,21-09-2019,6,22,5,0
+Sindicalizado,Victor,Morales Noble,89891,13-01-2021,5,20,5,0
+Sindicalizado,Christian Misael,Palma Montaño,16732,04-04-1996,30,30,5,0
+Sindicalizado,Erika Marina,Pantoja Garcia,26778,03-05-1989,37,32,5,0
+Sindicalizado,Andres,Perez Espitia,94886,07-05-2016,10,22,5,0
+Sindicalizado,Enrique,Perez Olivares,99881,31-03-2016,10,22,5,0
+Sindicalizado,Ingrid,Plata Sandoval,79448,06-04-2005,21,28,5,0
+Sindicalizado,Nuria,Pons Saez,83409,13-02-2005,21,28,5,0
+Sindicalizado,Bianca Josefina,Puga Morales,17002,22-02-1996,30,30,5,0
+Sindicalizado,Gabriela,Ramirez Jimenez,44809,28-10-1987,38,32,5,0
+Sindicalizado,Ariadna,Razo Salinas,47219,13-11-1988,37,32,5,0
+Sindicalizado,Lilia Teresa,Rivero Weber,79793,12-11-1990,35,32,5,0
+Sindicalizado,Eduardo,Robledo Rincon,61745,23-04-2001,25,28,5,0
+Sindicalizado,Ricardo,Rodriguez Avendaño,61401,01-03-2000,26,30,5,0
+Sindicalizado,Roberto Angel,Rodriguez Gomez Guerra,29625,21-08-2018,7,22,5,0
+Sindicalizado,Martha Patricia,Rosas Esquivel,71483,12-09-2023,2,14,5,0
+Sindicalizado,Juan Carlos,Rosellon Amezcua,23945,03-09-1989,36,32,5,0
+Sindicalizado,Martha Ilian,Salgado Abrego,69721,02-11-1985,40,32,5,0
+Sindicalizado,Jose Mauricio,Salvador Flores,37588,21-03-2014,12,24,5,0
+Sindicalizado,Maria Del Carmen,Sanchez Cadena,21885,18-07-2003,22,28,5,0
+Sindicalizado,Adriana,Sandoval Moreno,40319,18-03-1996,30,30,5,0
+Sindicalizado,Jesus Antonio,Sandoval Navarrete,63270,15-12-1985,40,32,5,0
+Sindicalizado,Luis Guillermo,Teoyotl Garcia,78396,01-10-1991,34,32,5,0
+Sindicalizado,Gonzalo,Uribe Jaimes,89437,05-05-2000,26,30,5,0
+Sindicalizado,Fabiola,Villela Cortes,50265,24-08-2025,0,0,0,0
+Sindicalizado,Luis Fernando,Barroso Vargas,37989,14-10-2015,10,22,5,0
+Sindicalizado,Adriana,Cruz Romero,83948,30-09-1991,34,32,5,0
+Sindicalizado,Trinidad Alejandra,Garcia Reyes,13683,03-10-2019,6,22,5,0
+Sindicalizado,Tabata Esbeyde,Hernandez Galindez,39272,13-07-1989,36,32,5,0
+Sindicalizado,Julio Vicente,Juarez Gamiz,96746,24-11-2010,15,24,5,0
+Sindicalizado,Horacio,Leon Perez,41493,08-02-2009,17,26,5,0
+Sindicalizado,Victor Manuel,Mendez Villanueva,36855,09-04-2023,3,16,5,0
+Sindicalizado,Fidel Adrian,Pineda Bedolla,69649,24-03-2005,21,28,5,0
+Sindicalizado,Minerva,Rojas Ruiz,68522,11-03-2001,25,28,5,0
+Sindicalizado,Mauricio,Sanchez Menchero,72395,04-09-2002,23,28,5,0
+Sindicalizado,Andrea,Torres Reyes,46878,28-08-1996,29,30,5,0
+Sindicalizado,Maria Del Consuelo,Yerena Capistran,80336,03-03-2017,9,22,5,0
+Sindicalizado,Elsa Veronica,Aguilar Casas,42228,16-02-2026,0,0,0,0
+Sindicalizado,Edwin,Alvarez Reyes,49002,11-05-1990,36,32,5,0
+Sindicalizado,Jose Juan,Betan Gonzalez,95226,25-03-1988,38,32,5,0
+Sindicalizado,Ana Laura,Correa Benitez,35640,23-04-1991,35,32,5,0
+Sindicalizado,Diana Goretti,Franco Olvera,84630,02-12-1985,40,32,5,0
+Sindicalizado,Francisco,Galvan De La Peña,64701,22-08-1992,33,32,5,0
+Sindicalizado,Oscar David,Gonzalez Caro,33794,17-01-1999,27,30,5,0
+Sindicalizado,Rosa Maria,Nares Ruiz,29208,30-12-2023,2,14,5,0
+Sindicalizado,Karina,Ramirez Olvera,16195,13-07-1995,30,30,5,0
+Sindicalizado,Jesus Gerardo,Torres Salcido,17172,05-06-2009,16,26,5,0
+Sindicalizado,Argelia Dolores,Trujillo Flores,91369,07-11-1994,31,32,5,0
+Sindicalizado,Mario Rafael,Vazquez Olivera,21255,05-05-2019,7,22,5,0
+Sindicalizado,Elienai,Abarca Rodriguez,83414,06-02-2021,5,20,5,0
+Sindicalizado,Agustin,Acevedo Anicasio,41949,01-06-1987,39,32,5,0
+Sindicalizado,Oscar,Albor Javier,75421,15-08-2017,8,22,5,0
+Sindicalizado,Ricardo,Calderon Sarabia,91391,22-09-2004,21,28,5,0
+Sindicalizado,Jose,Esparza Perez,36396,26-02-2019,7,22,5,0
+Sindicalizado,Alva,Flores Romero,41331,25-01-2012,14,24,5,0
+Sindicalizado,Sonia,Frias Martinez,99606,14-09-2018,7,22,5,0
+Sindicalizado,Fernando,Garces Poo,41014,14-08-2017,8,22,5,0
+Sindicalizado,Hector,Gomez Maldonado,45367,30-12-2010,15,24,5,0
+Sindicalizado,Arlenee Yadira,Lara Aviles,69139,11-07-2014,11,24,5,0
+Sindicalizado,Aracely,Loza Pineda,58238,13-07-1994,31,32,5,0
+Sindicalizado,Fernando,Lozano Ascencio,83043,19-02-1990,36,32,5,0
+Sindicalizado,Guillermo Anibal,Peimbert Frias,21943,10-07-2018,7,22,5,0
+Sindicalizado,Oscar Daniel,Badillo Perez,66513,28-04-2002,24,28,5,0
+Sindicalizado,Juan Carlos,Barron Pastor,71010,18-01-2014,12,24,5,0
+Sindicalizado,Fermin,Del Valle Del Valle,47986,12-06-2007,18,26,5,0
+Sindicalizado,Aaraon,Diaz Mendiburo,69495,28-06-2023,2,14,5,0
+Sindicalizado,Katya,Dominguez Ortiz,31796,20-04-2009,17,26,5,0
+Sindicalizado,Liliana Soledad,Jimenez Barron,84180,18-05-1994,32,32,5,0
+Sindicalizado,Esmeralda,Martinez Montes,47840,12-05-1989,37,32,5,0
+Sindicalizado,Alejandro,Mercado Celis,10599,24-05-2024,2,14,5,0
+Sindicalizado,Oliver,Santin Peña,76271,19-07-2006,19,26,5,0
+Sindicalizado,Juan Carlos Emmanuel,Tarriba Enciso,97972,08-01-2021,5,20,5,0
+Sindicalizado,Jose Luis,Valdes Ugalde,76767,13-08-1989,36,32,5,0
+Sindicalizado,Roberto,Zepeda Martinez,11720,30-11-1992,33,32,5,0
+Sindicalizado,Jessica Karina,Bautista Vergara,97455,30-12-2003,22,28,5,0
+Sindicalizado,Guadalupe Graciela,Chavez Olvera,10682,02-05-2018,8,22,5,0
+Sindicalizado,Ruben Alejandro,Gallardo Martinez,17295,11-09-2014,11,24,5,0
+Sindicalizado,Jose,Gasca Zamora,49714,19-08-2003,22,28,5,0
+Sindicalizado,Manuel,Hernandez Rosales,86319,18-10-1988,37,32,5,0
+Sindicalizado,Veronica,Mendoza Mora,82527,30-07-2024,1,12,5,0
+Sindicalizado,Alvaro Ignacio,Paipilla Daza,53759,29-04-1988,38,32,5,0
+Sindicalizado,Mariana,Sanchez Vieyra,16773,16-05-1999,27,30,5,0
+Sindicalizado,Ana Lorena,Valle Cornavaca,10545,28-02-2007,19,26,5,0
+Sindicalizado,Luz Adriana,Arreola Paz,33222,04-02-1997,29,30,5,0
+Sindicalizado,Laura Patricia,Bejarano Espinosa,78973,24-11-2016,9,22,5,0
+Sindicalizado,Patricia Fernanda,Briones Medina,31923,05-07-1987,38,32,5,0
+Sindicalizado,Amneris,Chaparro Martinez,98711,18-01-2015,11,24,5,0
+Sindicalizado,Modesta,Garcia Roa,27712,11-03-2010,16,26,5,0
+Sindicalizado,Lidia Patricia,Guerra Marroquin,32808,16-06-1988,37,32,5,0
+Sindicalizado,Servando Arturo,Jimenez Colin,66215,05-05-2010,16,26,5,0
+Sindicalizado,Alba,Jimenez Escobar,38512,30-08-2013,12,24,5,0
+Sindicalizado,Brenda Margarita,Macias Sanchez,40026,11-06-2023,2,14,5,0
+Sindicalizado,Wendy,Mortera Ruenes,12366,11-11-1997,28,30,5,0
+Sindicalizado,Lucia,Nuñez Rebolledo,91731,01-02-1990,36,32,5,0
+Sindicalizado,Nancy,Ordoñez Plata,29571,02-07-1988,37,32,5,0
+Sindicalizado,Marlene Carolina,Perez Limon,54650,03-03-2008,18,26,5,0
+Sindicalizado,Ixchel,Uribe Alcantara,61772,04-07-1989,36,32,5,0
+Sindicalizado,Antonio,Aguilar Lagunes,64528,22-01-2006,20,26,5,0
+Sindicalizado,Rocio,Becerra Montane,38446,21-11-2008,17,26,5,0
+Sindicalizado,Juan Mario,Perez Martinez,37311,21-12-1989,36,32,5,0
+Sindicalizado,Emanuel,Rodriguez Dominguez,32616,01-08-2005,20,26,5,0
+Sindicalizado,Carolina,Sanchez Garcia,96328,25-07-2018,7,22,5,0
+Sindicalizado,Maria Jesus,Cen Montuy,32286,19-01-2010,16,26,5,0
+Sindicalizado,David,De Angel Garcia,82983,31-10-2003,22,28,5,0
+Sindicalizado,Maria Carolina,Depetris ,87655,27-08-2004,21,28,5,0
+Sindicalizado,Raymundo David,Garcia Barron,23960,04-07-2009,16,26,5,0
+Sindicalizado,Silvia Beatriz,May Pech,75201,17-09-2007,18,26,5,0
+Sindicalizado,Aaron,Navarro Palma,46705,26-07-2015,10,22,5,0
+Sindicalizado,Erendira,Peniche Garcia,98516,10-03-2014,12,24,5,0
+Sindicalizado,Luis Ernesto,Santiago Pacheco,25018,30-08-1987,38,32,5,0
+Sindicalizado,Salvador,Tovar Mendoza,13931,04-09-2024,1,12,5,0
+Sindicalizado,Jose Luis,Belmont Lugo,12999,05-02-2005,21,28,5,0
+Sindicalizado,Yadira Alicia,Gallardo Guillen,84509,04-01-1992,34,32,5,0
+Sindicalizado,Abigail,Leyva Martinez,19385,01-09-2005,20,26,5,0
+Sindicalizado,Adela Noemi,Monroy Enriquez,45016,15-11-1995,30,30,5,0
+Sindicalizado,Alfredo,Sanchez Castañeda,74902,26-11-2014,11,24,5,0
+Sindicalizado,Nayatzin,Garrido Franco,82817,12-06-2024,1,12,5,0
+Sindicalizado,Vanessa Jannett,Granados Casas,94343,05-09-1994,31,32,5,0
+Sindicalizado,Arminda Valeria,Hernandez Flores,44894,23-08-2008,17,26,5,0
+Sindicalizado,Alfredo,Marquez Castillo,27472,01-11-2013,12,24,5,0
+Sindicalizado,Enrique,Provencio Durazo,28226,15-08-2019,6,22,5,0
+Sindicalizado,Guadalupe,Elizalde Molina,26154,21-04-1989,37,32,5,0
+Sindicalizado,Justus Friedrich Martin,Fenner ,45501,07-10-1997,28,30,5,0
+Sindicalizado,Marlene Del Rosario,Gomez Martinez,89431,08-06-2015,10,22,5,0
+Sindicalizado,Maria Elena,Medina Ortega,11237,03-10-2007,18,26,5,0
+Sindicalizado,Ada Ligia,Torres Maldonado,61294,04-07-1986,39,32,5,0
+Sindicalizado,Aldo Esteban,Castro Leon,50270,14-12-1988,37,32,5,0
+Sindicalizado,Jennifer,Hincapie Sanchez,91906,14-04-1996,30,30,5,0
+Sindicalizado,Monica,Isabel Resendiz,75378,03-06-1999,27,30,5,0
+Sindicalizado,Ricardo Itzcoatl,Maldonado Resendiz,25917,08-03-1999,27,30,5,0
+Sindicalizado,Blanca Rocio,Muciño Ramirez,76870,16-06-2020,5,20,5,0
+Sindicalizado,Martha Elizabeth,Alvarez Gonzalez,48820,21-05-1992,34,32,5,0
+Sindicalizado,Roberto Ascencion,Amaro Lomeli,15086,20-01-1994,32,32,5,0
+Sindicalizado,Gisel,Cosio Colina,81499,29-12-2001,24,28,5,0
+Sindicalizado,Jimena,Espinosa Chagoyan,97245,30-03-1994,32,32,5,0
+Sindicalizado,Jose Luis,Estrada Salas,15760,04-05-2014,12,24,5,0
+Sindicalizado,Maria Andrea,Giovine Yañez,45816,24-09-2022,3,16,5,0
+Sindicalizado,Rocio Carolina,Gutierrez Belmont,51488,07-11-2015,10,22,5,0
+Sindicalizado,Hilda Angelina,Maldonado Gomez,98294,07-08-2013,12,24,5,0
+Sindicalizado,Cesar Alejandro,Manrique Figueroa,31423,05-10-2007,18,26,5,0
+Sindicalizado,Delia Angelica,OReilly Haro,72652,05-09-1986,39,32,5,0
+Sindicalizado,Eduardo,Olguin Valencia,54983,10-05-1997,29,30,5,0
+Sindicalizado,Alma Clarisa,Rico Diaz,76941,17-05-2006,20,26,5,0
+Sindicalizado,Ma Guadalupe,Sanchez Mendoza,81408,26-10-2000,25,28,5,0
+Sindicalizado,Irubi,Alvarez Vazquez,13898,22-11-2016,9,22,5,0
+Sindicalizado,Ma Raquel,Brito Brito,47921,04-03-1986,40,32,5,0
+Sindicalizado,Felicitas,Gonzalez Barranco,59937,25-06-2010,15,24,5,0
+Sindicalizado,Alejandra,Odor Chavez,77523,09-08-2000,25,28,5,0
+Sindicalizado,Martha Elena,Romero Ramirez,67513,01-11-1991,34,32,5,0
+Sindicalizado,Martin Ramiro,Sandoval Cortes,93507,25-07-1995,30,30,5,0
+Sindicalizado,Evelia,Santana Chavarria,70300,26-06-2018,7,22,5,0
+Sindicalizado,Ana Bertha,Santiago Flores,98143,08-03-1991,35,32,5,0
+Sindicalizado,Martha Elba,Vicente Amparan,54222,18-10-2019,6,22,5,0
+Sindicalizado,Julio Cesar,Avalos Rodriguez,38403,16-06-2005,20,26,5,0
+Sindicalizado,Claudia Lineth,Bello Perez,38433,19-09-2018,7,22,5,0
+Sindicalizado,Guillermo Eugenio,Ceron Carrillo,91436,03-05-2001,25,28,5,0
+Sindicalizado,Maria De Los Angeles,Espino Rivera,60722,09-03-2006,20,26,5,0
+Sindicalizado,Maria Fatima,Gonzalez Olvera,72513,13-05-2000,26,30,5,0
+Sindicalizado,Gabriela Lorena,Gutierrez Schott,19555,20-02-1992,34,32,5,0
+Sindicalizado,Maria Edith,Hernandez Zamora,69012,08-09-2008,17,26,5,0
+Sindicalizado,Sidharta Yair,Manzano Valenzuela,22317,18-05-2013,13,24,5,0
+Sindicalizado,Lisandro,Pablo Olivares,72255,11-02-1993,33,32,5,0
+Sindicalizado,Alberto Octavio,Partida Gomez,13168,04-01-2005,21,28,5,0
+Sindicalizado,Ana Laura,Peniche Montfort,80393,20-12-1985,40,32,5,0
+Sindicalizado,Miguel Angel,Alamillo Hernandez,18423,03-05-2020,6,22,5,0
+Sindicalizado,Lester Erick,Arancibia Balderrama,24674,08-07-2011,14,24,5,0
+Sindicalizado,Jorge,Basave Kunhardt,58923,25-02-2024,2,14,5,0
+Sindicalizado,Eufemia,Basilio Morales,72979,30-05-2000,26,30,5,0
+Sindicalizado,Andres,Blancas Neria,16874,25-02-2025,1,12,5,0
+Sindicalizado,Jose,Carrera Diaz,84187,19-02-1989,37,32,5,0
+Sindicalizado,Luz Del Carmen,Castillo Reyes,55305,19-08-1988,37,32,5,0
+Sindicalizado,Moritz Alberto,Cruz Blanco,88518,07-01-1996,30,30,5,0
+Sindicalizado,Eric,Hernandez Ramirez,55257,28-03-1986,40,32,5,0
+Sindicalizado,Maria Victoria,Jimenez Sanchez,76773,14-08-2023,2,14,5,0
+Sindicalizado,Maria Irma,Manrique Campos,53810,17-02-2014,12,24,5,0
+Sindicalizado,Jose Manuel,Marquez Estrada,72763,21-01-1998,28,30,5,0
+Sindicalizado,Jose Carlos,Mendoza Rodriguez,31877,07-08-2010,15,24,5,0
+Sindicalizado,Alejandro,Merino Martinez,84511,10-11-2016,9,22,5,0
+Sindicalizado,Nayeli,Perez Juarez,12091,01-05-2007,19,26,5,0
+Sindicalizado,Berenice Patricia,Ramirez Lopez,34529,23-01-1994,32,32,5,0
+Sindicalizado,Jesus Rodrigo,Ramirez Negrete,66839,11-08-1995,30,30,5,0
+Sindicalizado,Graciela,Reynoso Rivas,85192,13-04-2018,8,22,5,0
+Sindicalizado,Evelyn Jazmin,Sanchez Fragoso,38380,20-11-1995,30,30,5,0
+Sindicalizado,Armando,Sanchez Vargas,18824,29-05-2003,23,28,5,0
+Sindicalizado,Martin,Torres Sosa,44432,26-10-2015,10,22,5,0
+Sindicalizado,Maria Elena,Vargas Sanchez,59480,12-10-2001,24,28,5,0
+Sindicalizado,Pedro,Angeles Jimenez,31391,15-09-2021,4,18,5,0
+Sindicalizado,Elizabeth,Fabian Nicolas,47112,27-11-2017,8,22,5,0
+Sindicalizado,Zaci Isabel,Gonzalez Torales,92155,30-05-2020,5,20,5,0
+Sindicalizado,Yareli,Jaidar Benavides,37336,24-03-2009,17,26,5,0
+Sindicalizado,Maria De Los Angeles,Juarez Jimenez,47779,17-08-2017,8,22,5,0
+Sindicalizado,Raquel,Lopez Zuñiga,48463,19-01-2008,18,26,5,0
+Sindicalizado,Riansares,Lozano De La Pola,95744,10-04-2014,12,24,5,0
+Sindicalizado,Angelica,Manrique Oropeza,55680,01-09-2022,3,16,5,0
+Sindicalizado,Hugo,Martinez Maguey,64750,01-04-2011,15,24,5,0
+Sindicalizado,Lizbeth,Martinez Vazquez,19387,14-06-2020,5,20,5,0
+Sindicalizado,Namibia,Rivera Lopez,10332,13-08-2022,3,16,5,0
+Sindicalizado,Araceli,Rodriguez Moreno,80594,09-02-1989,37,32,5,0
+Sindicalizado,Claudia,Ruiz Perez,33411,10-02-2012,14,24,5,0
+Sindicalizado,Columba,Sanchez Jimenez,61971,05-11-2009,16,26,5,0
+Sindicalizado,Nydia Karen,Silva Tapia,78248,19-11-2016,9,22,5,0
+Sindicalizado,Andrea Maribel,Soto Martinez,63659,26-01-2023,3,16,5,0
+Sindicalizado,Angelica Rocio,Velazquez Guadarrama,31878,14-05-2002,24,28,5,0
+Sindicalizado,Victor Hugo,Zamora Guerrero,96982,16-10-2007,18,26,5,0
+Sindicalizado,Veronica Esther,Acatitla Sanchez,27216,03-02-2012,14,24,5,0
+Sindicalizado,Jose Luis,Alamilla Soto,50475,21-08-1991,34,32,5,0
+Sindicalizado,Lucia,Anaya Duron,46361,29-12-2011,14,24,5,0
+Sindicalizado,Horacio Javier,Arroyo Diazconti,17902,19-02-1995,31,32,5,0
+Sindicalizado,Claudia,Chavez Aguilar,87602,30-05-2017,9,22,5,0
+Sindicalizado,Luis,Estrada Gonzalez,68446,04-08-2023,2,14,5,0
+Sindicalizado,Miguel Concepcion,Gama Ramirez,32120,11-09-2007,18,26,5,0
+Sindicalizado,Fernanda,Samaniego Bañuelos,71554,22-02-1986,40,32,5,0
+Sindicalizado,Gema Ivette,Sarmiento Gutierrez,82607,03-03-1994,32,32,5,0
+Sindicalizado,Arturo,Barrera Trejo,57665,17-09-2009,16,26,5,0
+Sindicalizado,Pedro Jesahel,Gonzalez Rodriguez,28795,01-03-2003,23,28,5,0
+Sindicalizado,Sergio,Miranda Pacheco,14978,01-01-2010,16,26,5,0
+Sindicalizado,Maria Teresa,Mondragon Reyes,14604,31-12-1989,36,32,5,0
+Sindicalizado,Juana Nora,Rivera Gomez,42218,14-06-1997,28,30,5,0
+Sindicalizado,Leticia,Salinas Coroy,96320,31-01-2002,24,28,5,0
+Sindicalizado,Maria Del Carmen,Sanchez Uriarte,37542,27-04-1991,35,32,5,0
+Sindicalizado,Juan Manuel,Serrano Avendaño,52342,10-02-2001,25,28,5,0
+Sindicalizado,Elisa,Speckman Guerra,14037,19-08-2019,6,22,5,0
+Sindicalizado,Aida Natzi,Vilchis Ortega,89572,06-10-2011,14,24,5,0
+Sindicalizado,Ana Georgina,Alba Betancourt,24218,24-10-2009,16,26,5,0
+Sindicalizado,Jaime Raul,Alberto Pimentel,71384,12-06-1998,27,30,5,0
+Sindicalizado,Alejandra Paola,Caballero Rueda,22993,18-10-2011,14,24,5,0
+Sindicalizado,Estefania,Delgadillo Hernandez,25798,24-02-2006,20,26,5,0
+Sindicalizado,Doris,Dominguez Zermeño,44673,12-08-2012,13,24,5,0
+Sindicalizado,Francisco Javier,Galicia Campos,76154,12-01-1997,29,30,5,0
+Sindicalizado,Jose Horacio,Galindo Avelino,72219,21-01-1989,37,32,5,0
+Sindicalizado,Margarita,Garcia Castillo,60823,11-11-2003,22,28,5,0
+Sindicalizado,Wendy Aide,Godinez Mendez,76125,22-06-2002,23,28,5,0
+Sindicalizado,Monica,Gonzalez Contro,99404,20-04-1985,41,32,5,0
+Sindicalizado,Sue Susana,Guerrero Gasca,27595,06-08-2001,24,28,5,0
+Sindicalizado,Francisco Raul,Guido Arce,68409,26-06-2005,20,26,5,0
+Sindicalizado,Ricardo,Hernandez Montes De Oca,83317,29-03-2015,11,24,5,0
+Sindicalizado,Jose Alejandro,Lara Torres,85626,18-09-2017,8,22,5,0
+Sindicalizado,Beatriz Adriana,Lechuga Hernandez,37017,15-11-1999,26,30,5,0
+Sindicalizado,Paloma Maria Angela,Martinez Gonzalez,83716,26-08-2004,21,28,5,0
+Sindicalizado,Rosa Maria,Mercado Corona,52529,24-05-2020,6,22,5,0
+Sindicalizado,Agustin,Montañez Nuñez,25751,26-07-1991,34,32,5,0
+Sindicalizado,Enrique Mauricio,Padron Innamorato,69511,29-05-2008,18,26,5,0
+Sindicalizado,Jesus Tadeo,Perez Sanchez,45402,15-07-2004,21,28,5,0
+Sindicalizado,Juan Manuel,Ramos San Juan,34295,24-06-2025,0,0,0,0
+Sindicalizado,Wendy Vanesa,Rocha Cacho,55432,12-11-2025,0,0,0,0
+Sindicalizado,Fernando,Santillan Gonzalez,29585,20-11-2023,2,14,5,0
+Sindicalizado,Jose Manuel,Segovia Coronel,63114,19-04-2004,22,28,5,0
+Sindicalizado,Alejandro,Teista Gonzalez,97011,19-12-2011,14,24,5,0
+Sindicalizado,Karla Beatriz,Templos Nuñez,86928,07-09-2005,20,26,5,0
+Sindicalizado,Elizabeth,Torres Garcia,65557,11-05-2008,18,26,5,0
+Sindicalizado,Maria De Jesus,Torres Gongora,10097,29-06-2005,20,26,5,0
+Sindicalizado,Juan Manuel,Vega Gomez,94464,22-02-1987,39,32,5,0
+Sindicalizado,Sofia,Ake Farfan,40372,14-01-1995,31,32,5,0
+Sindicalizado,Marcela,Amaro Rosales,96554,06-04-2018,8,22,5,0
+Sindicalizado,Areli Jazmin,Diaz Avila,58273,24-06-2012,13,24,5,0
+Sindicalizado,Maria Isabel,Garcia Rosas,71875,01-03-1991,35,32,5,0
+Sindicalizado,Silvia,Inclan Oseguera,76124,14-03-2017,9,22,5,0
+Sindicalizado,Jorge,Lara Valderrabano,32065,07-09-1996,29,30,5,0
+Sindicalizado,Jorge Alberto,Mejia Ruiz,76828,31-07-2015,10,22,5,0
+Sindicalizado,Beatriz Orquidea,Melo Martinez,74289,30-04-2000,26,30,5,0
+Sindicalizado,Javier,Navarro Garcia,28634,19-06-2015,10,22,5,0
+Sindicalizado,Carlos Antonio,Sanchez Rodriguez,89739,08-06-2025,0,0,0,0
+Sindicalizado,Talia,Santana Quintero,97534,07-04-1989,37,32,5,0
+Sindicalizado,Jorge Carlos,Santillan Gonzalez,33001,19-03-1996,30,30,5,0
+Sindicalizado,Lilian,Alvarez Arellano,49090,01-07-2009,16,26,5,0
+Sindicalizado,Maria Del Refugio,Campos Guardado,16312,15-10-2006,19,26,5,0
+Sindicalizado,Gabriel Manuel,Enriquez Hernandez,14116,11-04-1989,37,32,5,0
+Sindicalizado,Mercedes,Flores Reyna,73228,17-01-2002,24,28,5,0
+Sindicalizado,Alejandro,Fregoso Urbina,45300,17-12-2019,6,22,5,0
+Sindicalizado,Margarita,Gamez Montes,89905,13-06-1988,37,32,5,0
+Sindicalizado,Hector Gabriel,Garcia Montalvo,97435,09-04-1994,32,32,5,0
+Sindicalizado,Moramay,Guerra Garcia,79243,22-06-1989,36,32,5,0
+Sindicalizado,Rafael Horacio,Hernandez Olvera,47856,30-04-1993,33,32,5,0
+Sindicalizado,Sergio,Ibañez Cerda,66964,28-01-1999,27,30,5,0
+Sindicalizado,Fernando,Ibarra Chavez,96083,05-05-2018,8,22,5,0
+Sindicalizado,Reyna Leonor,Lam Alcazar,12547,06-06-2002,23,28,5,0
+Sindicalizado,Margarita,Leon Vega,46980,23-01-2019,7,22,5,0
+Sindicalizado,Ana Cecilia,Lopez Coreño,47992,26-12-1998,27,30,5,0
+Sindicalizado,Eduardo,Malaga Benitez,10516,26-02-1988,38,32,5,0
+Sindicalizado,Karla,Martinez Diego,98049,11-10-2004,21,28,5,0
+Sindicalizado,Jose Luis,Martinez Gonzalez,67688,19-04-1988,38,32,5,0
+Sindicalizado,Monica Barbara,Martinez Marin,73023,24-08-1999,26,30,5,0
+Sindicalizado,Shekoufeh,Mohammadi Shirmahaleh ,44112,13-06-1985,40,32,5,0
+Sindicalizado,Norma Angelica,Quezada Rojas,60742,11-10-1985,40,32,5,0
+Sindicalizado,Sergio,Reyes Coria,25844,18-12-2024,1,12,5,0
+Sindicalizado,Martha Lorena,Rodriguez Orduña,82549,10-07-2015,10,22,5,0
+Sindicalizado,Rodrigo,Romero Mendez,23695,16-07-1992,33,32,5,0
+Sindicalizado,Roberto,Romero Sandoval,10094,24-06-1997,28,30,5,0
+Sindicalizado,Maria Del Carmen Alejandra,Vigueras Avila,87855,30-06-2023,2,14,5,0
+Sindicalizado,Norma,Benitez Reyes,53816,30-04-2012,14,24,5,0
+Sindicalizado,Mario Arturo,Chavez Sandoval,83359,04-01-2001,25,28,5,0
+Sindicalizado,Diana Lesbia,Franco Gonzalez,68682,31-03-2015,11,24,5,0
+Sindicalizado,Gabriela,Gonzalez Ramirez,76445,11-07-1995,30,30,5,0
+Sindicalizado,Samuel,Herrera Castro,96031,14-01-1988,38,32,5,0
+Sindicalizado,Ivonne Karina,Herrera Rodriguez,29108,16-09-2003,22,28,5,0
+Sindicalizado,Martha Patricia,Pelaez Flores,17682,15-01-1998,28,30,5,0
+Sindicalizado,Daniel Guillermo,Perez Ubaldo,24736,05-07-2005,20,26,5,0
+Sindicalizado,Nohemi Maria Del Pilar,Sanchez Sandoval,38007,23-08-2017,8,22,5,0
+Sindicalizado,Julio Cesar,Sandoval Reyes,89441,13-04-2021,5,20,5,0
+Sindicalizado,Silvia Diana,Velazquez Merlo,24248,07-09-2009,16,26,5,0
+Sindicalizado,Cesar,Villalobos Acosta,22517,27-06-2023,2,14,5,0
+Sindicalizado,Juan Manuel,Zurita Sanchez,68396,04-01-2012,14,24,5,0
+Sindicalizado,Jonathan,Altamirano Pacheco,54406,10-10-2005,20,26,5,0
+Sindicalizado,Gabriela,De La Cruz Flores,84243,10-04-1987,39,32,5,0
+Sindicalizado,Francisco,De La Cruz Vazquez,33335,04-02-1991,35,32,5,0
+Sindicalizado,Claudia,De La Garza Galvez,52995,17-04-2012,14,24,5,0
+Sindicalizado,Juan Gabriel,Flores De La Torre,60406,09-10-2014,11,24,5,0
+Sindicalizado,Ana Laura,Gallardo Gutierrez,13933,13-09-1999,26,30,5,0
+Sindicalizado,Jose Ramon,Gamboa Felix,61657,05-12-1994,31,32,5,0
+Sindicalizado,Jonathan,Giron Palau,48083,29-11-2025,0,0,0,0
+Sindicalizado,Fernando,Gonzalez Contreras,54076,05-04-1997,29,30,5,0
+Sindicalizado,Jorge Alberto,Hernandez Hernandez,30883,21-12-1988,37,32,5,0
+Sindicalizado,Juan Ulises,Macias Ocegueda,40464,24-12-1993,32,32,5,0
+Sindicalizado,Felipe,Melendez Piñon,53734,16-10-1985,40,32,5,0
+Sindicalizado,Ilihutsy,Monroy Casillas,99221,01-09-2007,18,26,5,0
+Sindicalizado,Juan Roman,Monroy De La Rosa,50417,20-12-2010,15,24,5,0
+Sindicalizado,Cuitlahuac,Oropeza Alcantara,80668,23-02-2021,5,20,5,0
+Sindicalizado,Julio Cesar,Ramirez Alcantara,45414,08-03-1997,29,30,5,0
+Sindicalizado,Karla,Rangel Montalvo,99600,10-02-2001,25,28,5,0
+Sindicalizado,Mayra Elizabeth,Razura Barranco,25229,21-07-1994,31,32,5,0
+Sindicalizado,Amanda,Rosales Bada,31241,25-04-2000,26,30,5,0
+Sindicalizado,Armando,Torres Romero,70386,14-07-2020,5,20,5,0
+Sindicalizado,Katherine Viviana,Velasquez Cardenas,59459,17-01-2003,23,28,5,0
+Sindicalizado,Dafne Citlalli,Abad Martinez,72176,26-10-2022,3,16,5,0
+Sindicalizado,Fabian,Aguilar Cabrera,59706,21-05-1990,36,32,5,0
+Sindicalizado,Guillermo,Delgado Roman,46639,26-05-2001,25,28,5,0
+Sindicalizado,Roberto,Hernandez Ceron,92964,31-08-2004,21,28,5,0
+Sindicalizado,Pablo Alfredo,Onofre Hernandez,32292,10-04-2019,7,22,5,0
+Sindicalizado,Cesar Augusto,Ramirez Velazquez,97136,20-05-2026,0,0,0,0
+Sindicalizado,Perla Olivia,Rodriguez Resendiz,15290,16-01-2018,8,22,5,0
+Sindicalizado,Sergio,Sandoval Camargo,15242,21-02-2014,12,24,5,0
+Sindicalizado,Jose Enrique,Sandoval Gonzalez,55398,18-07-1991,34,32,5,0
+Sindicalizado,Nidia Guadalupe,Solis Rivero,18371,30-05-2000,26,30,5,0
+Sindicalizado,Angelica Maria,Valenzuela ,47688,28-09-2009,16,26,5,0
+Sindicalizado,Guadalupe Yasmin,Aguilar Martinez,35234,09-03-2012,14,24,5,0
+Sindicalizado,Diana Mildred,Algara Duran,73571,05-11-2020,5,20,5,0
+Sindicalizado,Luis Alberto,Angulo Medina,63460,15-06-1993,32,32,5,0
+Sindicalizado,Alan Oliver,Ariza Roldan,55757,23-06-2008,17,26,5,0
+Sindicalizado,Ana Laura,Brull Jimenez,97272,26-03-2005,21,28,5,0
+Sindicalizado,Elvia Patricia,Bueno Cordoba,36257,24-10-2004,21,28,5,0
+Sindicalizado,Nestor,Chavarria Rodriguez,52804,31-07-2001,24,28,5,0
+Sindicalizado,Maria Esther,Corona Maya,67295,26-05-2005,21,28,5,0
+Sindicalizado,Silke,Cram Heydrich,43303,27-06-2017,8,22,5,0
+Sindicalizado,Anaid Quetzali,Cruz Pimentel,15979,31-03-2010,16,26,5,0
+Sindicalizado,Ana Berenice,De La Barrera Aviles,28367,03-07-2022,3,16,5,0
+Sindicalizado,Erick,De La Barrera Montppellier,81541,29-02-1992,34,32,5,0
+Sindicalizado,Patricia Yolanda,De La Peña Sobarzo,33031,14-12-1992,33,32,5,0
+Sindicalizado,Alejandra Cecilia,Delgado Zavala,52702,04-08-1989,36,32,5,0
+Sindicalizado,Boris,Escalante Ramirez,53725,08-06-2003,22,28,5,0
+Sindicalizado,Jose Antonio,Esteva Ramirez,75926,14-10-1995,30,30,5,0
+Sindicalizado,Francisco,Estrada Porrua,79345,24-03-2020,6,22,5,0
+Sindicalizado,Maria Soledad,Funes Arguello,14603,05-09-2021,4,18,5,0
+Sindicalizado,Patricia,Gamboa Sanchez,99010,03-03-1985,41,32,5,0
+Sindicalizado,Francisco Moises,Garcia Hernandez,12065,04-11-1997,28,30,5,0
+Sindicalizado,Jesus,Garcia Perez,36756,09-05-2016,10,22,5,0
+Sindicalizado,Francisco,Garibay Valencia,16519,06-02-1997,29,30,5,0
+Sindicalizado,Manuel,Garza Gonzalez,52888,25-08-2009,16,26,5,0
+Sindicalizado,Guillermo,Gil Alarcon,42923,30-11-2020,5,20,5,0
+Sindicalizado,Luis Guillermo,Granados Ponce,63773,03-02-2010,16,26,5,0
+Sindicalizado,Flor Monica,Gutierrez Alcantara,71465,13-01-2008,18,26,5,0
+Sindicalizado,Jose Humberto,Hernandez Correa,35979,06-05-2018,8,22,5,0
+Sindicalizado,Imelda,Hernandez Ruiz,56150,05-06-1990,36,32,5,0
+Sindicalizado,Gustavo,Jimenez Bagues,11458,01-07-2015,10,22,5,0
+Sindicalizado,Edgar,Leyva Diaz,76373,10-12-2007,18,26,5,0
+Sindicalizado,Ernesto,Lino Luna,85398,29-05-2022,4,18,5,0
+Sindicalizado,Gloria Georgina,Lira Ortega,24263,02-04-1993,33,32,5,0
+Sindicalizado,Alejandra,Lopez Espinosa,18132,08-03-1997,29,30,5,0
+Sindicalizado,Mariana,Luna Barros,51088,28-05-2017,9,22,5,0
+Sindicalizado,Jaime,Macedo Salgado,97173,15-07-2008,17,26,5,0
+Sindicalizado,Maria Del Carmen Sandra,Martinez Mendez,79510,16-06-1996,29,30,5,0
+Sindicalizado,Felipe,Martinez Pacheco,63210,14-08-2018,7,22,5,0
+Sindicalizado,Francisco Javier,Martinez Ramirez,52458,16-01-1987,39,32,5,0
+Sindicalizado,Luis Miguel,Medina Camacho,36523,04-01-2022,4,18,5,0
+Sindicalizado,Luz Maria,Mendoza Sanlucar,54769,10-05-1999,27,30,5,0
+Sindicalizado,Octavio,Moctezuma Vega,52073,04-12-2021,4,18,5,0
+Sindicalizado,Maria Concepcion Alicia,Mondragon Hurtado,50891,23-10-1993,32,32,5,0
+Sindicalizado,Pedro Alberto,Montiel Morales,20338,16-07-2021,4,18,5,0
+Sindicalizado,Maricela,Morales Angeles,98727,29-06-2017,8,22,5,0
+Sindicalizado,Jesus,Moreno Velazquez,44664,22-02-1996,30,30,5,0
+Sindicalizado,Juan Servando,Nuñez Farfan,64412,28-01-2025,1,12,5,0
+Sindicalizado,Julieta,Ojeda Gomez,67214,21-05-2020,6,22,5,0
+Sindicalizado,Jimena,Olveres Montiel,89183,27-06-2013,12,24,5,0
+Sindicalizado,Hilda Marcela,Perez Escobedo,68595,05-08-2008,17,26,5,0
+Sindicalizado,Geovanni,Perez Ortega,15674,19-10-2011,14,24,5,0
+Sindicalizado,Aram,Pichardo Duran,14006,25-11-2001,24,28,5,0
+Sindicalizado,Maria Angelica Javiera,Pino Farias,31903,27-12-2016,9,22,5,0
+Sindicalizado,Jose Juan,Pliego Silva,45629,21-03-2003,23,28,5,0
+Sindicalizado,Samuel,Ponce De Leon Rosales,86646,07-03-1990,36,32,5,0
+Sindicalizado,Blanca Lucia,Prado Pano,63130,21-07-2000,25,28,5,0
+Sindicalizado,Hugo Ivan,Ramirez Barajas,43639,25-10-2001,24,28,5,0
+Sindicalizado,Leovigildo Javier,Ramirez Suarez,55495,04-12-2005,20,26,5,0
+Sindicalizado,Maria Fernanda,Rivera Ortiz,44956,20-06-2014,11,24,5,0
+Sindicalizado,Erik Jahir,Robles Rosales,38708,25-02-2021,5,20,5,0
+Sindicalizado,Patricia,Rodriguez Duran,45987,07-04-2016,10,22,5,0
+Sindicalizado,Homero,Rodriguez Serrano,94674,19-04-2003,23,28,5,0
+Sindicalizado,Claribell Yolotzin,Rodriguez Villegas,55796,29-08-2007,18,26,5,0
+Sindicalizado,Mauricio Ernesto,Rojas Martinez,39179,23-06-2017,8,22,5,0
+Sindicalizado,Blanca Veronica,Salinas Mendoza,22897,20-06-2001,24,28,5,0
+Sindicalizado,Jose Sabino,Samano Castillo,28558,24-12-2024,1,12,5,0
+Sindicalizado,Christian,Sohlenkamp ,28547,27-08-1998,27,30,5,0
+Sindicalizado,Jose Francisco,Valdes Galicia,30142,26-01-2003,23,28,5,0
+Sindicalizado,Javier,Vazquez Ortega,30104,08-10-2019,6,22,5,0
+Sindicalizado,Sandra,Vazquez Quiroz,84795,29-09-1990,35,32,5,0
+Sindicalizado,Renata Maria,Villalba Cohen,67665,16-04-1992,34,32,5,0
+Sindicalizado,Areli,Villalva Alvarez,30970,14-07-2002,23,28,5,0
+Sindicalizado,Maria Del Carmen,Armijo Abdo,56654,22-05-2005,21,28,5,0
+Sindicalizado,Iliana Margarita,Bahena Arellano,65141,05-11-2019,6,22,5,0
+Sindicalizado,Santiago,Castillo Ramirez,58748,28-11-2012,13,24,5,0
+Sindicalizado,Pablo,Castorena Fuentes,59544,14-12-2016,9,22,5,0
+Sindicalizado,Ayari,Fuentes Hernandez,36956,08-07-2008,17,26,5,0
+Sindicalizado,Maria Esperanza,Martinez Romero,42734,22-11-2020,5,20,5,0
+Sindicalizado,Carlos Enrique,Mendoza Nava,78331,03-02-1990,36,32,5,0
+Sindicalizado,Andrea,Ortiz Olvera,16151,19-02-2026,0,0,0,0
+Sindicalizado,Leonor,Perez Martinez,98348,27-08-2012,13,24,5,0
+Sindicalizado,Mirna,Perez Sanchez,47819,27-06-2015,10,22,5,0
+Sindicalizado,Gustavo Roberto,Rodriguez Diaz,15118,05-10-2005,20,26,5,0
+Sindicalizado,Daniel,Barron Pastor,35137,20-11-2005,20,26,5,0
+Sindicalizado,Felipe Francisco,Castillon Barraza,41911,15-02-1993,33,32,5,0
+Sindicalizado,Oscar Edel,Contreras Lopez,44348,26-05-2002,24,28,5,0
+Sindicalizado,Wencel Jose,De La Cruz Hernandez,78672,22-07-2014,11,24,5,0
+Sindicalizado,Jorge Noe,Diaz De Leon Hernandez,26128,04-09-2005,20,26,5,0
+Sindicalizado,Manuel,Herrera Zaldivar,78283,20-10-2019,6,22,5,0
+Sindicalizado,Martha Elena,Molina Anguiano,66162,19-06-2023,2,14,5,0
+Sindicalizado,Eduardo Antonio,Murillo Bracamontes,51373,28-09-2011,14,24,5,0
+Sindicalizado,Oscar,Raymond Herrera,43403,30-09-1992,33,32,5,0
+Sindicalizado,Armando,Reyes Serrato,97431,24-01-1991,35,32,5,0
+Sindicalizado,Fernando,Rojas Iñiguez,41488,23-02-1996,30,30,5,0
+Sindicalizado,Margot,Sainz Romero,18068,01-02-2000,26,30,5,0
+Sindicalizado,Gabriel,Saldaña Reyna,88786,20-04-2005,21,28,5,0
+Sindicalizado,Hugo Jesus,Tiznado Vazquez,17072,18-07-2025,0,0,0,0
+Sindicalizado,Rafael,Vazquez Duhalt,29519,06-02-2024,2,14,5,0
+Sindicalizado,Trino Armando,Zepeda Partida,59044,12-02-1987,39,32,5,0
+Sindicalizado,Jose Antonio,Aramburo Grave,90860,24-08-2021,4,18,5,0
+Sindicalizado,Eric Alejandro,Cab Ruiz,95252,10-04-2001,25,28,5,0
+Sindicalizado,David,Calles Castillo,12760,13-05-2008,18,26,5,0
+Sindicalizado,Adrian,Cantu Alvarado,78072,25-01-2006,20,26,5,0
+Sindicalizado,Rafael De Jesus,Colunga Castillo,83963,25-08-2017,8,22,5,0
+Sindicalizado,Jose Leonardo,De La Rosa Higuera,38330,25-06-2012,13,24,5,0
+Sindicalizado,Marco Antonio,Hernandez Perez,58853,11-02-2011,15,24,5,0
+Sindicalizado,Sergio Patricio,Lizarraga Gutierrez,26202,27-12-2012,13,24,5,0
+Sindicalizado,Fernando Antonio,Marquez Lara,56831,10-01-1998,28,30,5,0
+Sindicalizado,Manuel Alberto,Martinez Diaz,43581,27-08-2003,22,28,5,0
+Sindicalizado,Maurilio,Montoya Bugarin,78534,10-06-2023,2,14,5,0
+Sindicalizado,Marcos,Morales Santos,87003,17-01-1996,30,30,5,0
+Sindicalizado,Oskar Yosimar,Orta Rodriguez,69471,11-01-1993,33,32,5,0
+Sindicalizado,Ligia Lucina,Perez Cruz,23003,08-06-1989,36,32,5,0
+Sindicalizado,Ernesto,Rivera Macias,85454,22-10-2010,15,24,5,0
+Sindicalizado,Manuel Ulises,Salazar Rico,41460,30-03-1994,32,32,5,0
+Sindicalizado,Abraham,Sassoe Vazquez,83558,03-02-2019,7,22,5,0
+Sindicalizado,Erik Jesus,Velazquez Villar,63000,23-12-2013,12,24,5,0
+Sindicalizado,Jose Luis,Aragon Vera,25101,18-01-2014,12,24,5,0
+Sindicalizado,Remy Fernand,Avila Foucat,14118,10-05-2014,12,24,5,0
+Sindicalizado,Luz Maria,Lopez Marin,83713,24-02-1994,32,32,5,0
+Sindicalizado,Miguel Angel,Morales Baca,48054,19-12-2011,14,24,5,0
+Sindicalizado,Eric Mauricio,Rivera Muñoz,73732,27-05-2001,25,28,5,0
+Sindicalizado,Maria Angelica,Ruiz Alonso,71594,20-04-2012,14,24,5,0
+Sindicalizado,Pedro,Salas Castillo,17597,02-01-2025,1,12,5,0
+De Confianza,Geraldy,Garcia Torres,66836,10-08-2021,4,18,0,0
+De Confianza,Alejandra Patricia,Larrazabal De La Via,82452,13-03-2012,14,24,0,0
+De Confianza,Karine Annick Therese,Lefebvre ,37268,27-09-2012,13,24,0,0
+De Confianza,Jose Antonio,Navarrete Pacheco,15707,02-05-2024,2,14,0,0
+De Confianza,Maria Isabel,Ramirez Ramirez,81389,13-02-2016,10,22,0,0
+De Confianza,Morelia Ibone,Alvarez Llanes,67113,08-06-2010,15,24,0,0
+De Confianza,Noe,Barcenas Torres,51840,10-06-2004,21,28,0,0
+De Confianza,Adriana,Briseño Chavez,48026,31-07-2008,17,26,0,0
+De Confianza,Luis Abel,Castorena Martinez,82928,16-02-1990,36,32,0,0
+De Confianza,Edgardo,Roldan Pensado,91224,19-09-2017,8,22,0,0
+De Confianza,Jose Ferran,Valdez Lorenzo,87866,07-05-2011,15,24,0,0
+De Confianza,Iliana Beatriz,Martinez Hernandez,15961,09-07-1988,37,32,0,0
+De Confianza,Vicente Diego,Ortega Del Vecchyo,26624,06-08-2016,9,22,0,0
+De Confianza,Carla Daniela,Robles Espinoza,84897,26-01-1988,38,32,0,0
+De Confianza,Humberto Andres,Carrillo Calvet,32455,11-12-1996,29,30,0,0
+De Confianza,Adriana,Cruz Cortes,61175,20-11-1988,37,32,0,0
+De Confianza,Ruben Yvan Maarten,Fossion ,69426,27-10-2005,20,26,0,0
+De Confianza,Jose Luis,Mateos Trigos,83211,20-08-2001,24,28,0,0
+De Confianza,Oscar,Mendoza Santiago,45135,14-09-2006,19,26,0,0
+De Confianza,Antonio,Ramirez Fernandez,21853,12-07-1999,26,30,0,0
+De Confianza,Osbaldo,Resendis Antonio,94392,19-08-1993,32,32,0,0
+De Confianza,Edgar,Rojas Vivas,32295,30-06-2009,16,26,0,0
+De Confianza,Raul,Sampieri Cabrera,59646,28-03-2005,21,28,0,0
+De Confianza,Francisco Xavier Del Espiritu Santo,Soberon Mainero,53030,03-02-1990,36,32,0,0
+De Confianza,Brenda Carolina,Arias Martin,56820,22-06-2005,20,26,0,0
+De Confianza,Vladimir Anton,Avila Reese,78579,14-09-1994,31,32,0,0
+De Confianza,Oscar Armando,Chapa Hernandez,45583,15-12-2013,12,24,0,0
+De Confianza,Erika,Estevez Medina,87075,12-06-1996,29,30,0,0
+De Confianza,Ruben Anquilino,Flores Meza,83626,25-09-2003,22,28,0,0
+De Confianza,Fernando,Garfias Macedo,77008,24-04-2003,23,28,0,0
+De Confianza,Francisco Alejandro,Guerra Suchil,38331,10-08-2001,24,28,0,0
+De Confianza,Carmelo Jorge,Guzman Ceron,32358,26-10-2023,2,14,0,0
+De Confianza,Liliana,Hernandez Cervantes,52461,10-02-1993,33,32,0,0
+De Confianza,Ana Carolina,Keiman Freire,77215,11-04-2011,15,24,0,0
+De Confianza,Yair Emmanuel,Krongold Herrera,81419,25-12-1985,40,32,0,0
+De Confianza,Rosalia,Langarica Lebre,59418,12-12-2025,0,0,0,0
+De Confianza,Lourdes Margarita,Perez Cardona,72838,01-04-2008,18,26,0,0
+De Confianza,Angelina,Salmeron Godoy,82057,16-11-2011,14,24,0,0
+De Confianza,Maria Teresa,Sanchez Rincon,54683,15-05-1996,30,30,0,0
+De Confianza,Maria Elena,Santos Morales,24494,07-10-2019,6,22,0,0
+De Confianza,Alan Morgan,Watson Forster,85180,28-01-2004,22,28,0,0
+De Confianza,Felix,Diaz Santos,52540,23-02-2022,4,18,0,0
+De Confianza,Javier Alonso,Hernandez Landa,94851,14-11-2020,5,20,0,0
+De Confianza,Joel,Herrera Vazquez,77538,04-03-2006,20,26,0,0
+De Confianza,David Salome,Hiriart Garcia,65831,18-02-2012,14,24,0,0
+De Confianza,Laurence,Sabin ,36731,26-03-2015,11,24,0,0
+De Confianza,Erika Maria,Benitez Lizaola,50642,13-11-1997,28,30,0,0
+De Confianza,Jose Luis,Calderon Leon,90259,10-12-2013,12,24,0,0
+De Confianza,Liliana,Figueroa Carrillo,36053,30-03-1993,33,32,0,0
+De Confianza,Maria Eugenia,Garcia Campuzano,38069,24-07-2017,8,22,0,0
+De Confianza,Serguei,Jarikov ,68256,01-03-2023,3,16,0,0
+De Confianza,Esteban Antolin,Luna Aguilar,69111,11-12-2013,12,24,0,0
+De Confianza,Yessenia Lizbett,Mendez Beltran,71730,05-07-2013,12,24,0,0
+De Confianza,Francisco Fermin,Murillo Bracamontes,69070,09-06-2016,9,22,0,0
+De Confianza,Juan Manuel,Nuñez Alfonso,45794,12-10-1986,39,32,0,0
+De Confianza,Yudicel,Ortega Facundo,74491,18-02-2018,8,22,0,0
+De Confianza,Michael Gerard,Richer ,62028,05-06-2006,19,26,0,0
+De Confianza,Francisco,Villa Suarez,75445,04-05-2003,23,28,0,0
+De Confianza,Jose Luis,Alanis Gonzalez,20030,02-01-1989,37,32,0,0
+De Confianza,Gerardo,Arevalo Guzman,23683,17-06-1993,32,32,0,0
+De Confianza,Claudia Alejandrina,Canela Galvan,39217,28-09-1985,40,32,0,0
+De Confianza,Leon Felipe,Comi Aguilera,77213,01-12-2011,14,24,0,0
+De Confianza,Maria De La Paz,Cruickshank Villanueva,13707,14-01-2022,4,18,0,0
+De Confianza,Maria Del Refugio,Gonzalez Flores,89903,28-04-2000,26,30,0,0
+De Confianza,Maria Del Carmen Auxilio,Gonzalez Villaseñor,56805,25-03-2008,18,26,0,0
+De Confianza,Lazaro,Guevara Lopez,33400,28-09-2014,11,24,0,0
+De Confianza,Virginia,Leon Regagnon,23351,11-01-2003,23,28,0,0
+De Confianza,Susana Aurora,Magallon Puebla,76708,13-08-1995,30,30,0,0
+De Confianza,Jose Domingo,Martinez Gomez,65502,01-10-1996,29,30,0,0
+De Confianza,Pedro,Mercado Ruaro,62074,17-05-2004,22,28,0,0
+De Confianza,Uriel,Morales Hernandez,40685,27-08-2011,14,24,0,0
+De Confianza,Marcelo Rodrigo,Pace ,67344,06-07-1988,37,32,0,0
+De Confianza,Enrique,Sandoval Ballesteros,14234,26-07-2001,24,28,0,0
+De Confianza,David,Velazquez Portilla,41609,12-11-2016,9,22,0,0
+De Confianza,Angel Salvador,Arias Montes,42257,25-02-2003,23,28,0,0
+De Confianza,Rosamond,Coates Ione,18787,29-03-1989,37,32,0,0
+De Confianza,Felipe Nery,Moreno Marcial,72622,17-04-2025,1,12,0,0
+De Confianza,Katherine,Renton ,79039,20-05-2021,5,20,0,0
+De Confianza,Sayra Alejandra,Sanchez Siordia,72434,09-07-1988,37,32,0,0
+De Confianza,Jazmin,Acosta Reza,28418,18-04-1986,40,32,0,0
+De Confianza,Libertad,Barron Palos,60089,01-07-1996,29,30,0,0
+De Confianza,Santiago Francisco,Caballero Benitez,16123,13-01-1990,36,32,0,0
+De Confianza,Rogelio,Chavez Ayala,85585,28-08-2019,6,22,0,0
+De Confianza,Sonia Guadalupe,Corona Loya,90422,08-11-1993,32,32,0,0
+De Confianza,America Alejandra,Cortes Valtierra,52150,14-02-2000,26,30,0,0
+De Confianza,Lilian Itzel,Delgado Morales,39887,01-12-2003,22,28,0,0
+De Confianza,Maria Cristina,Espinosa Ocaña,99592,05-03-1988,38,32,0,0
+De Confianza,Neptali,Gonzalez Gomez,40571,12-02-2010,16,26,0,0
+De Confianza,Hermes,Leon Vargas,31130,01-03-2025,1,12,0,0
+De Confianza,Myriam,Mondragon Ceballos,45658,03-08-2006,19,26,0,0
+De Confianza,Saul Noe,Ramos Sanchez,69581,26-06-1992,33,32,0,0
+De Confianza,Juan Adrian,Reyes Cervantes,10345,30-10-2006,19,26,0,0
+De Confianza,Jorge Alejandro,Reyes Esqueda,93973,24-06-2006,19,26,0,0
+De Confianza,Jose,Reyes Gasga,31088,31-07-2002,23,28,0,0
+De Confianza,Raymundo,Rodriguez Salgado,97941,10-11-1992,33,32,0,0
+De Confianza,Mercedes,Rodriguez Villafuerte,96543,30-04-2014,12,24,0,0
+De Confianza,Miriam Maria De Jesus,Romero Chavez,49470,01-07-2014,11,24,0,0
+De Confianza,Cesar Gustavo,Ruiz Trejo,42715,29-05-2021,5,20,0,0
+De Confianza,Francisco Javier,Sevilla Perez,69441,07-01-2005,21,28,0,0
+De Confianza,Samuel,Tehuacanero Cuapa,57987,16-03-1991,35,32,0,0
+De Confianza,Andrea,Valdes Hernandez,45189,17-05-1999,27,30,0,0
+De Confianza,Hesiquio,Vargas Hernandez,58868,18-04-2000,26,30,0,0
+De Confianza,Eric,Vazquez Jauregui,18509,24-06-1997,28,30,0,0
+De Confianza,Margarita Erna,Caballero Miranda,60360,17-07-2001,24,28,0,0
+De Confianza,Marco,Calo ,17979,25-06-2017,8,22,0,0
+De Confianza,Araceli,Carrasco Castillo,91579,05-11-1999,26,30,0,0
+De Confianza,Jose Alberto,Flandes Mendoza,70449,08-08-1997,28,30,0,0
+De Confianza,Angel Gerardo,Garduño Castro,59634,29-01-2011,15,24,0,0
+De Confianza,Octavio,Gomez Ramos,14371,02-03-2021,5,20,0,0
+De Confianza,Maricarmen,Hernandez Cervantes,21503,15-04-2005,21,28,0,0
+De Confianza,Guillermo De Jesus,Hernandez Garcia,70068,06-10-1999,26,30,0,0
+De Confianza,Arturo,Iglesias Mendoza,63899,26-06-1990,35,32,0,0
+De Confianza,Vladimir,Kostoglodov ,75739,22-06-2012,13,24,0,0
+De Confianza,Oscar Edgar,Lopez Garcia,10815,13-02-1990,36,32,0,0
+De Confianza,Jose Luis,Macias Vazquez,60261,15-11-2024,1,12,0,0
+De Confianza,Agustin Ismael,Pineda Cruz,36217,27-12-2008,17,26,0,0
+De Confianza,Monica,Ruiz Avila,69784,01-05-1997,29,30,0,0
+De Confianza,Ana Maria,Soler Arechalde,93216,04-09-1999,26,30,0,0
+De Confianza,Giovanni,Sosa Ceballos,78099,15-07-1986,39,32,3,0
+De Confianza,Hector,Tecanhuey Sanchez,43054,09-12-2005,20,26,0,0
+De Confianza,Gabriela,Torres Navarro,40393,17-02-1991,35,32,0,0
+De Confianza,Viviana,Torres Valle,94658,08-11-2010,15,24,0,0
+De Confianza,Juan Americo,Gonzalez Esparza,49216,24-09-2000,25,28,3,0
+De Confianza,Madelaine,Martinez Dominguez,22454,19-07-2009,16,26,0,0
+De Confianza,Federico Guillermo,Fernandez Christlieb,53154,19-11-1990,35,32,0,0
+De Confianza,Maria Del Pilar,Fernandez Lomelin,70719,14-04-1992,34,32,0,0
+De Confianza,Arturo,Garcia Romero,47592,25-02-2002,24,28,0,0
+De Confianza,Jaime,Gaytan Gil,59656,14-01-1999,27,30,3,0
+De Confianza,Luis Alberto,Gonzalez Cervantes,51815,27-03-2013,13,24,0,0
+De Confianza,Luis Raul,Iturbe Fuentes,97868,26-01-1985,41,32,0,0
+De Confianza,Lilia De Lourdes,Manzo Delgado,43883,11-08-2007,18,26,0,0
+De Confianza,Ana Melisa,Pardo Montaño,49531,24-06-1986,39,32,0,0
+De Confianza,Hector Daniel,Resendiz Lopez,87584,26-06-1998,27,30,3,0
+De Confianza,Mariana,Rodriguez Rangel,36760,14-05-1994,32,32,3,0
+De Confianza,Ana Isabel,Romano Schneider,54145,27-08-2002,23,28,0,0
+De Confianza,Maria Teresa,Sanchez Salazar,89313,13-09-2023,2,14,0,0
+De Confianza,Sofia De La Cruz,Segovia Mora,42054,27-04-2019,7,22,0,0
+De Confianza,Erika,Segoviano Roldan,65632,07-06-2006,19,26,3,0
+De Confianza,Alberto,Valor ,36910,08-08-2011,14,24,0,0
+De Confianza,Anayeli,Vazquez Estrada,14529,30-12-2007,18,26,0,0
+De Confianza,Maria Isabel,Vazquez Padilla,32311,26-04-1985,41,32,3,0
+De Confianza,Rocio Jetzabel,Alcantara Hernandez,87919,15-09-2000,25,28,0,0
+De Confianza,Alexandra,Alvarez Rios,69792,04-06-2019,6,22,0,0
+De Confianza,Ricardo,Barragan Manzo,83949,24-01-2009,17,26,3,0
+De Confianza,Ofelia,Barrientos Bernabe,78229,02-06-2003,23,28,0,0
+De Confianza,Julio Jesus,Caballero Corona,16631,06-07-1989,36,32,0,0
+De Confianza,Ana Maria Lizeth,Caballero Garcia,75476,02-08-2014,11,24,0,0
+De Confianza,Marina Edna,Castillo Rodriguez,45955,12-04-2010,16,26,3,0
+De Confianza,Laura Elizabeth,Esparza Lopez,72649,26-07-1996,29,30,0,0
+De Confianza,Luis,Espinosa Arrubarrena,75923,04-10-2009,16,26,0,0
+De Confianza,Nabor,Estrada Avila,69410,08-08-2015,10,22,3,0
+De Confianza,Elisa,Fitz Diaz,69807,29-06-1992,33,32,3,0
+De Confianza,Claudia Luz,Hernandez Villegas,34049,08-07-2008,17,26,3,0
+De Confianza,Maria Del Socorro,Lozano Garcia,67299,05-01-2011,15,24,3,0
+De Confianza,Fernando Javier,Martinez Mendoza,55369,13-06-2007,18,26,3,0
+De Confianza,Josep Anton,Moreno Bedmar,84771,24-07-2009,16,26,0,0
+De Confianza,Marco Antonio,Mostalac Leon,35433,29-04-1998,28,30,0,0
+De Confianza,Diego Mauricio,Murillo Perez,56507,19-11-2013,12,24,0,0
+De Confianza,Fernando,Nuñez Useche,18338,05-03-2023,3,16,0,0
+De Confianza,Maria Isabel,Ponce Urbieta,63587,20-10-1994,31,32,3,0
+De Confianza,Maria Guadalupe,Quintino Cintora,61591,26-09-1986,39,32,0,0
+De Confianza,Elizabeth,Solleiro Rebolledo,94239,30-11-2016,9,22,0,0
+De Confianza,Olivia,Zamora Martinez,38736,20-04-1991,35,32,0,0
+De Confianza,Daniel,Arizmendi Rodriguez,41849,17-09-2000,25,28,0,0
+De Confianza,Thierry Paul Rene,Calmus Catrin,58342,16-01-2014,12,24,0,0
+De Confianza,Maria Elena,Arcos Almazan,40584,14-04-1986,40,32,0,0
+De Confianza,Karla Paola,Ballesteros Ramirez,84858,23-02-2019,7,22,0,0
+De Confianza,Raul Jose,Bobes Ruiz,62830,04-01-2001,25,28,0,0
+De Confianza,Lucia Benita,Brito Ocampo,22456,11-08-2020,5,20,0,0
+De Confianza,Rosa Laura,Camarena Mejia,84907,28-12-2013,12,24,3,0
+De Confianza,Martha Elena,Carrasco Fuentes,35901,25-10-2017,8,22,0,0
+De Confianza,Carlos,Castellanos Barba,52912,28-02-1987,39,32,0,0
+De Confianza,Adan,Chavez Castillo,36793,20-10-1994,31,32,0,0
+De Confianza,Andrea Sachi,Diaz Villaseñor,96973,22-03-2003,23,28,0,0
+De Confianza,Victor Daniel Ladislao,Garzon Cortes,87790,08-09-1995,30,30,3,0
+De Confianza,Aliesha Araceli,Gonzalez Arenas,60943,04-11-2016,9,22,3,0
+De Confianza,Sergio,Guerrero Salazar,65641,09-02-2015,11,24,3,0
+De Confianza,Maria Imelda,Lopez Villaseñor,71170,13-08-2007,18,26,0,0
+De Confianza,Carlos Francisco,Martinez Hernandez,86159,10-11-2013,12,24,3,0
+De Confianza,Luis Antonio,Mendoza Sierra,23412,11-02-2023,3,16,0,0
+De Confianza,Miguel Angel,Morales Mendoza,80170,03-07-1997,28,30,0,0
+De Confianza,Sonia Georgina,Olguin Garcia,74431,20-04-2024,2,14,0,0
+De Confianza,Enrique,Ortega Soto,17182,30-03-1991,35,32,0,0
+De Confianza,Omar,Rangel Rivera,94543,25-11-1999,26,30,0,0
+De Confianza,Jaime David,Rico Malfavon,13665,25-06-2012,13,24,3,0
+De Confianza,Sonia Isabel,Serna Alvarez,20724,10-09-1994,31,32,0,0
+De Confianza,Jaai Ariadna,Sodi Villa,69599,29-09-1999,26,30,3,0
+De Confianza,Omar,Antolin Camarena,32310,19-08-2025,0,0,0,0
+De Confianza,Antonio,Capella Kort,52302,05-01-2005,21,28,0,0
+De Confianza,Erendira Esther,Carreño Rodriguez,37787,29-12-2020,5,20,3,0
+De Confianza,Federico Jesus,Cazarez Bush,53822,06-05-1993,33,32,3,0
+De Confianza,Alma Maria,Diaz Barriga Casales,29186,30-05-2019,7,22,0,0
+De Confianza,Nahiely,Flores Fajardo,44240,25-09-1992,33,32,0,0
+De Confianza,Ricardo,Gomez Aiza,60306,25-05-2002,24,28,3,0
+De Confianza,Jorge,Gonzalez Enriquez,21682,26-04-2024,2,14,0,0
+De Confianza,Isabel Alicia,Hubard Escalera,15077,21-06-2016,9,22,0,0
+De Confianza,Monica,Leñero Padierna,13044,25-04-2011,15,24,0,0
+De Confianza,Francisco,Marmolejo Rivas,22115,04-02-1999,27,30,0,0
+De Confianza,Octavio,Mendoza Hernandez,45116,26-04-2011,15,24,0,0
+De Confianza,Felipe,Meneses Tello,62930,07-11-1997,28,30,0,0
+De Confianza,Juan Jose,Montellano Ballesteros,35252,04-04-2004,22,28,0,0
+De Confianza,Viridiana,Muñoz Acosta,50142,06-05-1989,37,32,0,0
+De Confianza,Imelda Maria,Paredes Zamorano,57690,03-10-2023,2,14,0,0
+De Confianza,Karla Maristel,Soto Palomo,80456,24-09-2005,20,26,0,0
+De Confianza,Elizabeth,Dominguez Soto,78551,12-09-2011,14,24,0,0
+De Confianza,Fabiola,Manjarrez Gutierrez,13192,29-09-2006,19,26,0,0
+De Confianza,Nelly,Mellado Roman,36948,18-09-2000,25,28,0,0
+De Confianza,Salvador,Perez Esteva,86539,06-02-2019,7,22,3,0
+De Confianza,Adriana,Hansberg Pastor,33867,15-07-2011,14,24,3,0
+De Confianza,Patricia,Cano Sanchez,58521,06-07-1985,40,32,0,0
+De Confianza,Marcela,Castillo Figa,57056,25-06-1986,39,32,3,0
+De Confianza,Gladys Edith,Cortes Romero,58823,14-08-2005,20,26,0,0
+De Confianza,Baldomero,Esquivel Rodriguez,79354,29-06-2010,15,24,0,0
+De Confianza,Katy Angelica,Fonseca Salcedo,73609,11-07-1997,28,30,3,0
+De Confianza,Ma Del Carmen,Garcia Gonzalez,80449,13-08-2000,25,28,0,0
+De Confianza,Paula Ximena,Garcia Reynaldos,47770,17-01-2022,4,18,0,0
+De Confianza,Erendira,Garcia Rios,61055,04-06-1991,35,32,0,0
+De Confianza,Edmundo,Guzman Percastegui,40634,29-06-1999,26,30,0,0
+De Confianza,Felipe,Guzman Ruiz,50627,11-01-2023,3,16,0,0
+De Confianza,Juan Carlos,Hernandez Guzman,36617,12-08-1991,34,32,0,0
+De Confianza,Marcos,Hernandez Rodriguez,28275,26-08-2009,16,26,3,0
+De Confianza,Anna,Kozina ,94553,09-05-2004,22,28,0,0
+De Confianza,Jose Guadalupe,Lopez Cortes,20110,02-08-2001,24,28,0,0
+De Confianza,Priscila Azucena,Lopez Ortiz,20429,08-09-1998,27,30,0,0
+De Confianza,Javier Manuel,Martinez Amezquita,39807,01-08-1990,35,32,3,0
+De Confianza,Diego,Martinez Otero,58681,03-09-2005,20,26,0,0
+De Confianza,Luis Demetrio,Miranda Gutierrez,56469,29-01-1992,34,32,0,0
+De Confianza,Abel,Moreno Carcamo,18845,08-03-1987,39,32,3,0
+De Confianza,Beatriz,Quiroz Garcia,96010,09-08-1990,35,32,0,0
+De Confianza,Dulce Daniela,Ramirez Tirado,84797,10-01-2012,14,24,0,0
+De Confianza,Braulio Victor,Rodriguez Molina,48698,12-10-1990,35,32,0,0
+De Confianza,Zoyla,Rosas Baruch,61645,07-11-2024,1,12,0,0
+De Confianza,Ruben Alfredo,Toscano ,23279,09-02-2004,22,28,0,0
+De Confianza,Pablo,Barberis Blostein,74988,05-02-1992,34,32,0,0
+De Confianza,Gibran,Fuentes Pineda,17305,26-07-1995,30,30,0,0
+De Confianza,Clara Eugenia,Garza Hume,55163,01-11-1986,39,32,0,0
+De Confianza,Helena Montserrat,Gomez Adorno,59145,17-03-1985,41,32,3,0
+De Confianza,Carlos Ignacio,Hernandez Castellanos,79485,31-07-1993,32,32,3,0
+De Confianza,Nayeli,Hernandez Rodriguez,30441,07-07-1993,32,32,0,0
+De Confianza,Leonardo,Hernandez Sanchez,59477,17-08-2001,24,28,0,0
+De Confianza,Pilar Eunice,Martinez Martinez,59766,06-01-2002,24,28,0,0
+De Confianza,Zuri Isrraim,Maza Ortiz,78280,18-07-2019,6,22,0,0
+De Confianza,Ramses Humberto,Mena Chavez,42942,29-12-2007,18,26,0,0
+De Confianza,Erik,Molino Minero Re,21612,24-10-2004,21,28,0,0
+De Confianza,Ivan,Naumkin ,59616,14-08-2020,5,20,0,0
+De Confianza,Hernando,Ortega Carrillo,18712,03-05-2012,14,24,3,0
+De Confianza,Sandra,Palau Calderon,19630,30-11-2016,9,22,0,0
+De Confianza,Ana Cecilia,Perez Arteaga,56576,03-05-1998,28,30,0,0
+De Confianza,Gabriel,Ramos Fernandez,37290,15-09-2002,23,28,0,0
+De Confianza,Rodrigo Javier,Raymundo Perez,50494,05-01-2019,7,22,0,0
+De Confianza,Diana Lizbeth,Salazar Rojas,31745,16-01-1998,28,30,0,0
+De Confianza,Maria Del Rocio,Sanchez Avillaneda,14225,25-03-2019,7,22,0,0
+De Confianza,Veronica,Torres Rosas,35874,20-11-2006,19,26,3,0
+De Confianza,Pablo Xavier,Villaseñor Obscura,64277,18-04-2007,19,26,0,0
+De Confianza,Diego Francisco,Abad Cruz,81066,07-10-2022,3,16,0,0
+De Confianza,Maria Eugenia,Allende Arandia,26598,29-03-2010,16,26,3,0
+De Confianza,Ruben,Alvarado Flores,81846,28-12-1995,30,30,3,0
+De Confianza,Javier,Bautista Hernandez,31535,12-09-2021,4,18,0,0
+De Confianza,Georgina,Bazan Zamudio,38662,13-05-2002,24,28,0,0
+De Confianza,Eduardo,Botero Jaramillo,23200,27-07-2004,21,28,3,0
+De Confianza,Maria Del Rocio,Cassaigne Hernandez,73181,10-04-1993,33,32,0,0
+De Confianza,Rosa Maria,Chavez Parra,42674,19-08-2021,4,18,0,0
+De Confianza,Margarita Elizabeth,Cisneros Ortiz,61991,16-09-1996,29,30,0,0
+De Confianza,Brenda,Figueroa Gonzalez,10456,21-03-2018,8,22,0,0
+De Confianza,Rosa Maria,Flores Serrano,96229,13-04-2002,24,28,0,0
+De Confianza,Yanira,Garcia Estrada,70244,25-04-2007,19,26,0,0
+De Confianza,Enrique Ramon,Gomez Rosas,58307,03-07-1993,32,32,0,0
+De Confianza,Ramon,Gutierrez Castrejon,13428,14-08-2013,12,24,0,0
+De Confianza,Jose Enrique,Guzman Vazquez,70746,14-07-2008,17,26,3,0
+De Confianza,Norma Patricia,Lopez Acosta,87206,14-09-2015,10,22,0,0
+De Confianza,Dulce Maria,Lopez Nava,35047,30-01-1992,34,32,0,0
+De Confianza,Angelica Del Rocio,Lozano Cuevas,57679,30-10-1994,31,32,0,0
+De Confianza,Araceli,Martinez Lorenzana,57598,27-08-2008,17,26,3,0
+De Confianza,Carlos Javier,Mendoza Escobedo,98743,11-01-1994,32,32,0,0
+De Confianza,Margarita,Moctezuma Riubi,84733,27-08-2001,24,28,0,0
+De Confianza,Alejandro,Morales Morales,36895,28-07-2001,24,28,0,0
+De Confianza,Alexandra,Ossa Lopez,29330,13-01-1999,27,30,0,0
+De Confianza,Xavier,Palomas Molina,32812,25-04-1987,39,32,3,0
+De Confianza,Fernando,Peña Mondragon,20905,28-04-2000,26,30,0,0
+De Confianza,Josefina Elizabeth,Plata Garcia,69253,15-03-2000,26,30,0,0
+De Confianza,Leonardo,Ramirez Guzman,43419,08-04-2014,12,24,0,0
+De Confianza,Rosa Maria,Ramirez Zamora,67217,08-05-2018,8,22,0,0
+De Confianza,Lilia,Rubio Loza,35224,21-10-1992,33,32,3,0
+De Confianza,Luz Angelica,Sandoval Bautista,16255,17-05-2008,18,26,0,0
+De Confianza,Adriana Monserrat,Torres Gonzalez,29469,14-08-1989,36,32,0,0
+De Confianza,Flor Lizeth,Torres Ortiz,47209,26-06-2018,7,22,0,0
+De Confianza,Gloria,Moreno Rodriguez,71537,05-10-2014,11,24,0,0
+De Confianza,Javier,Villanueva Morales,58746,01-05-1992,34,32,0,0
+De Confianza,Alma Del Carmen,Rivero Santiago,95593,07-03-2010,16,26,0,0
+De Confianza,Monserrat,Bizarro Sordo,96706,30-05-1987,39,32,0,0
+De Confianza,Ana Karla,Bobadilla Valencia,24629,10-07-2009,16,26,3,0
+De Confianza,Analhy,Flores Villanueva,56896,07-03-2026,0,0,0,0
+De Confianza,Serguei,Fomine ,98550,27-09-1989,36,32,0,0
+De Confianza,Gerardo,Gutierrez Gonzalez,53423,10-10-2017,8,22,3,0
+De Confianza,Ilich Argel,Ibarra Alvarado,91255,29-10-1995,30,30,3,0
+De Confianza,Enrique Jaime,Lima Muñoz,26873,05-08-1995,30,30,0,0
+De Confianza,Oscar Alejandro,Luna Cruz,82916,23-10-2013,12,24,0,0
+De Confianza,Magdalena,Miranda Avalos,40427,22-06-2005,20,26,0,0
+De Confianza,Odette,Pacheco Santos,38235,06-04-1999,27,30,0,0
+De Confianza,Beatriz,Peña Huerta,61919,18-08-1986,39,32,0,0
+De Confianza,Angelica Estrella,Ramos Peña,52608,02-10-2013,12,24,0,0
+De Confianza,Diego,Solis Ibarra,17510,20-06-2003,22,28,0,0
+De Confianza,Carlos Alberto,Tellez Esquivel,92775,14-02-2021,5,20,0,0
+De Confianza,Maria Teresa,Vazquez Mejia,25272,26-11-2003,22,28,3,0
+De Confianza,Chumin,Wang Chen,22009,15-03-2014,12,24,3,0
+De Confianza,Carlos Alberto,Woolfolk Frias,67832,13-01-2022,4,18,0,0
+De Confianza,Ismeli,Alfonso Lopez,49339,08-10-2003,22,28,0,0
+De Confianza,Livier,Zamudio Villalon,41359,24-09-2019,6,22,3,0
+De Confianza,Josefina Araceli,Cedillo Lara,29802,23-07-2012,13,24,0,0
+De Confianza,Fernando,Cordova Tapia,89482,11-08-2004,21,28,0,0
+De Confianza,Pindaro,Diaz Jaimes,55266,19-05-2025,1,12,0,0
+De Confianza,Frank Raul,Gio Argaez,73205,06-02-2010,16,26,0,0
+De Confianza,Mario Alejandro,Gomez Ponce,19625,03-11-2016,9,22,3,0
+De Confianza,Alfredo,Govea Fernandez Cano,56577,04-12-2016,9,22,0,0
+De Confianza,Diego Guillermo,Juarez Corona,37616,28-10-1998,27,30,0,0
+De Confianza,Alfredo,Landa Herrera,56662,21-04-2015,11,24,3,0
+De Confianza,Rodolfo Valentino,Linaldi Laureano,66347,04-09-2006,19,26,0,0
+De Confianza,Jose Estuardo,Lopez Vera,35189,15-08-1994,31,32,0,0
+De Confianza,Maria Luisa,Machain Castillo,74813,02-10-2018,7,22,3,0
+De Confianza,Ignacio,Palomar Morales,77184,29-07-2022,3,16,3,0
+De Confianza,Jose Luis,Peralta Arias,68759,27-12-1998,27,30,0,0
+De Confianza,Jose Carlos,Quiroga Gamboa,44578,02-08-2024,1,12,3,0
+De Confianza,Guillermo,Roqueñi Ibarguengoitia,46784,06-04-2024,2,14,3,0
+De Confianza,Flavio Cristobal,Rosado Dorantes,54316,02-04-1987,39,32,0,0
+De Confianza,Felipe,Amezcua Martinez,51955,22-12-2014,11,24,0,0
+De Confianza,America Marcela,Cisneros Flores,66125,28-06-2018,7,22,0,0
+De Confianza,Diana Iveth,Lopez Garcia,32219,27-06-2011,14,24,3,0
+De Confianza,Juan Pablo,Carricart Ganivet,29271,08-12-2014,11,24,0,0
+De Confianza,Cosijoesa,Gomez Ramirez,39455,25-05-1997,29,30,3,0
+De Confianza,Fernando,Negrete Soto,46207,04-05-1997,29,30,3,0
+De Confianza,Mario,Arredondo Rivera,67317,02-02-2012,14,24,0,0
+De Confianza,Armando Rosalio,Canto Canto,38067,30-12-2021,4,18,0,0
+De Confianza,Angel,Cedillo Hernandez,78390,22-04-2012,14,24,0,0
+De Confianza,Roberto,Coria Ortega,30543,22-03-2014,12,24,0,0
+De Confianza,Mayra,Furlan Magaril,31242,12-02-2018,8,22,0,0
+De Confianza,Aurey,Galvan Lobato,47987,24-04-2016,10,22,0,0
+De Confianza,Bertha Maria Josefina,Gonzalez Pedrajo,38122,01-09-1998,27,30,3,0
+De Confianza,Alba Sofia,Gutierrez Ramirez,62436,31-08-2010,15,24,0,0
+De Confianza,Claudia Ivette,Islas Vargas,59657,02-04-2025,1,12,3,0
+De Confianza,Paula,Licona Limon,97213,27-03-2022,4,18,3,0
+De Confianza,Maria Del Pilar,Martinez Martinez,59117,28-05-1996,30,30,3,0
+De Confianza,Pablo,Montiel Gonzalez,65474,11-01-2011,15,24,0,0
+De Confianza,Julio Eduardo Roque,Moran Andrade,96411,12-01-2024,2,14,0,0
+De Confianza,Laura Maria,Ongay Larios,73580,21-01-1992,34,32,0,0
+De Confianza,Manuel,Ortinez Benavides,32456,29-01-2013,13,24,0,0
+De Confianza,Hector Antonio,Pineda Balcazar,15214,06-03-2022,4,18,0,0
+De Confianza,Augusto Cesar,Poot Hernandez,56325,30-06-2019,6,22,0,0
+De Confianza,Ruth,Rincon Heredia,89157,26-03-2007,19,26,0,0
+De Confianza,Claudia Veronica,Rivera Cerecedo,32089,19-04-2018,8,22,0,0
+De Confianza,Tamara Luti,Rosenbaum Emir,93084,08-05-2024,2,14,3,0
+De Confianza,Maria Del Carmen,Ruiz Valderrabano,14080,30-04-2005,21,28,3,0
+De Confianza,Raul,Tafolla Rodriguez,98873,04-10-2009,16,26,0,0
+De Confianza,Jose Antonio,Torres Galvan,65113,01-03-2013,13,24,3,0
+De Confianza,Jose Francisco,Torres Quiroz,80027,30-06-1992,33,32,0,0
+De Confianza,Luis Bernardo,Tovar Y Romo,90092,29-12-1994,31,32,0,0
+De Confianza,Jaime Ivan,Velasco Velazquez,79573,17-10-1999,26,30,3,0
+De Confianza,Alexis Armando,Aguilar Arevalo,95295,15-05-1995,31,32,0,0
+De Confianza,Wolfgang Peter,Bietenholz ,22444,14-09-1994,31,32,0,0
+De Confianza,Yuri,Bonder Grimberg,95188,22-09-2020,5,20,0,0
+De Confianza,Emilio,Bucio Carrillo,61477,06-04-2018,8,22,0,0
+De Confianza,Fabio,De Colle ,51607,11-09-1988,37,32,3,0
+De Confianza,Alejandro,Heredia Barbero,96858,09-05-1998,28,30,0,0
+De Confianza,Benjamin,Leal Acevedo,43843,25-10-2010,15,24,0,0
+De Confianza,Roberto De Jesus,Leon Montiel,62494,27-10-1991,34,32,0,0
+De Confianza,Lukas,Nellen Filla,12627,26-09-2022,3,16,3,0
+De Confianza,Sergio,Ortega Pescina,52272,28-02-1985,41,32,0,0
+De Confianza,Jose,Rangel Gutierrez,74217,23-08-2021,4,18,0,0
+De Confianza,Alejandra,Reyes Mancilla,55323,20-07-1994,31,32,0,0
+De Confianza,Patricia,Sanchez Martinez,56418,01-09-2016,9,22,0,0
+De Confianza,Ana Lilia,Sanchez Regla,44647,29-02-2008,18,26,0,0
+De Confianza,Antigona,Segura Peralta,63522,19-03-1985,41,32,0,0
+De Confianza,Maria Magdalena,Sierra Flores,15912,02-05-2004,22,28,3,0
+De Confianza,J Guadalupe,Tamayo Elizondo,61450,29-04-1995,31,32,0,0
+De Confianza,Veronica,Torres Valenzuela,75382,21-02-1994,32,32,0,0
+De Confianza,Alfred Barry,URen Cortes,97724,03-12-2020,5,20,3,0
+De Confianza,Francisco Javier,Acosta Rojero,95001,02-12-2004,21,28,0,0
+De Confianza,Baltazar,Becerril Lujan,88642,10-06-1986,39,32,0,0
+De Confianza,Luis,Cardenas Torres,98580,22-04-2018,8,22,0,0
+De Confianza,Sonia Patricia,Caro Cardenas,35114,13-03-1987,39,32,0,0
+De Confianza,Adriana Arely,Garcia Botello,87960,24-02-2022,4,18,3,0
+De Confianza,Cruz,Garcia Morales,39307,28-05-2003,23,28,3,0
+De Confianza,David Isaac,Juarez Lopez,98125,03-08-1990,35,32,3,0
+De Confianza,Jaqueline,Juarez Ramos,49710,16-02-2021,5,20,3,0
+De Confianza,Hilda Maria,Lomeli Buyoli,61492,21-12-1988,37,32,0,0
+De Confianza,Lidia Judith,Martinez Carrera,75487,18-09-1996,29,30,0,0
+De Confianza,Alfredo,Martinez Jimenez,25435,22-03-1998,28,30,0,0
+De Confianza,Arturo,Ocadiz Ramirez,99338,05-07-1994,31,32,0,0
+De Confianza,Adrian,Ochoa Leyva,27039,29-08-2013,12,24,3,0
+De Confianza,Gabriela,Ortega Nieto,93824,13-12-1996,29,30,0,0
+De Confianza,Laura Alicia,Palomares Aguilera,72561,28-02-2021,5,20,0,0
+De Confianza,Christian,Rodriguez Caro,16998,23-04-2009,17,26,0,0
+De Confianza,Hector,Rosales Zarco,40810,04-09-1986,39,32,3,0
+De Confianza,Lorenzo Patrick,Segovia Forcella,13701,02-03-2023,3,16,3,0
+De Confianza,Mario,Trejo Loyo,32908,06-04-1990,36,32,0,0
+De Confianza,Maria Brenda,Valderrama Blanco,94156,14-08-2015,10,22,3,0
+De Confianza,Laura,Vicente Martin,46836,01-06-2002,24,28,0,0
+De Confianza,Sergio Ivan,Ancona Martinez,97038,11-07-2014,11,24,0,0
+De Confianza,Ana Elena,Escalante Hernandez,21226,03-12-1989,36,32,0,0
+De Confianza,Ana Cecilia,Espinosa Garcia,67078,14-11-2018,7,22,3,0
+De Confianza,Juan Enrique,Fornoni Agnelli,21939,17-01-1989,37,32,0,0
+De Confianza,Romina Paola,Fragoso Serralde,58771,24-08-2009,16,26,0,0
+De Confianza,Carlos Roberto,Gamboa Dorantes,83701,11-12-2019,6,22,3,0
+De Confianza,Lizbeth,Hernandez Reyes,29915,19-01-2010,16,26,0,0
+De Confianza,Yosune,Miquelajauregui Graf,44304,07-12-2016,9,22,0,0
+De Confianza,Maria De Jesus,Monroy Flores,54002,26-10-2024,1,12,0,0
+De Confianza,Claudia,Pedroza Hernandez,22963,25-01-2014,12,24,3,0
+De Confianza,Martin,Perez Alvarado,15100,20-05-1997,29,30,0,0
+De Confianza,Silvia,Rangel Chavez,39534,07-03-2001,25,28,3,0
+De Confianza,Ella Gloria,Vazquez Dominguez,97166,30-05-2019,7,22,0,0
+De Confianza,Rogelio,Arellano Ostoa,57306,16-11-2003,22,28,0,0
+De Confianza,Reyna Elizabeth,Caballero Cruz,35540,18-03-2014,12,24,3,0
+De Confianza,Bertha,Esquivel Quiroz,51255,05-12-2008,17,26,0,0
+De Confianza,Antonio,Gonzalez Cruz,80813,25-12-1993,32,32,0,0
+De Confianza,Maricela,Luna Muñoz,58067,12-11-2007,18,26,3,0
+De Confianza,Alejandro Javier,Mata Acosta,37708,07-12-2018,7,22,3,0
+De Confianza,Hugo,Merchant Nancy,25434,06-07-2009,16,26,3,0
+De Confianza,Maria Isabel,Miranda Saucedo,87852,01-12-1997,28,30,0,0
+De Confianza,Maria Teresa,Morales Guzman,38609,06-08-2018,7,22,0,0
+De Confianza,J Elias,Pacheco Hernandez,62275,03-01-2017,9,22,3,0
+De Confianza,Juan Francisco,Garcia Peña,68762,27-11-2020,5,20,3,0
+De Confianza,Juan Carlos,Hidalgo Cuellar,70634,05-04-2006,20,26,0,0
+De Confianza,Antonio Marcelo,Juarez Reyes,83381,11-08-2020,5,20,0,0
+De Confianza,Erika,Ruiz Vazquez,65278,25-09-2015,10,22,0,0
+De Confianza,Gladys Erendira,Aviles Ortega,68958,29-06-1991,34,32,0,0
+De Confianza,Karla Graciela,Cedano Villavicencio,22603,16-06-2021,4,18,3,0
+De Confianza,Luis Manuel,Diaz Delgado,19604,25-06-2013,12,24,0,0
+De Confianza,Maribel,Fernandez Perez,34277,26-01-2016,10,22,3,0
+De Confianza,Daniela Paulina,Juarez Bahena,37663,08-10-1992,33,32,0,0
+De Confianza,Carlos David,Leal Fulgencio,42953,22-09-1988,37,32,3,0
+De Confianza,Xavier,Mathew ,78261,07-11-2005,20,26,3,0
+De Confianza,Nini Rose,Mathews ,19736,24-11-2013,12,24,0,0
+De Confianza,Celeste,Morales Santiago,44255,07-09-2003,22,28,0,0
+De Confianza,Jesus,Muñiz Soria,95307,20-11-1997,28,30,0,0
+De Confianza,Beatriz,Olvera Rodriguez,13930,02-12-2021,4,18,0,0
+De Confianza,Aaron Isai,Perez Diaz,61443,09-04-1994,32,32,3,0
+De Confianza,Ma Angelica,Perez Rodriguez,39535,31-12-2024,1,12,0,0
+De Confianza,Claudia,Ramirez Rosas,84196,26-04-2026,0,0,0,0
+De Confianza,Miguel,Robles Perez,38313,22-07-2011,14,24,0,0
+De Confianza,Osvaldo,Rodriguez Hernandez,61888,30-06-2016,9,22,3,0
+De Confianza,Francisco Javier,Rojas Menendez,41823,25-07-2018,7,22,0,0
+De Confianza,Alberto,Santos Zavaleta,52858,16-09-1986,39,32,3,0
+De Confianza,Jorge Alberto,Tenorio Hernandez,67613,14-04-1995,31,32,0,0
+De Confianza,Juan Manuel,Valero Charvel,74377,15-06-2000,25,28,3,0
+De Confianza,Jorge Alejandro,Wong Loya,34582,23-05-2024,2,14,3,0
+De Confianza,Ek,Del Val De Gortari,97820,16-12-1985,40,32,0,0
+De Confianza,Guillermo Nicolas,Murray Tortarolo,38583,03-04-2013,13,24,0,0
+De Confianza,Diego Rafael,Perez Salicrup,13805,23-10-2016,9,22,0,0
+De Confianza,Rodrigo,Sandoval Garcia,38177,05-08-1996,29,30,3,0
+De Confianza,Gustavo Ramon,Bruzual Alfonzo,85204,20-05-1990,36,32,3,0
+De Confianza,Carlos Eugenio,Carrasco Gonzalez,99527,05-12-2011,14,24,0,0
+De Confianza,Diana Leticia,Garcia Orozco,28746,27-01-2014,12,24,0,0
+De Confianza,Rafael,Hernandez Leon,77336,30-05-1996,30,30,0,0
+De Confianza,Luis Alberto,Zapata Gonzalez,13136,14-01-2007,19,26,3,0
+De Confianza,Maria Rocio,Bastida Garcia,54074,13-07-2000,25,28,3,0
+De Confianza,Miguel Angel,Bazan Ramirez,64809,23-08-2002,23,28,0,0
+De Confianza,Norma Angelica,Cuevas Trejo,13793,22-07-1986,39,32,0,0
+De Confianza,Gustavo,De La Cruz Martinez,34767,21-11-2004,21,28,0,0
+De Confianza,Rosa Patricia,Delgado Santos,74218,02-04-2009,17,26,3,0
+De Confianza,Jose Ocotlan,Flores Flores,96034,09-03-2022,4,18,0,0
+De Confianza,Leticia,Gallegos Cazares,92665,22-11-2017,8,22,0,0
+De Confianza,Jesus,Garduño Mejia,76934,21-06-2002,23,28,0,0
+De Confianza,Maria Herlinda,Montiel Sanchez,25575,21-02-1990,36,32,3,0
+De Confianza,Eduardo,Pineda Mendoza,82370,16-04-1997,29,30,0,0
+De Confianza,Nora Elia,Reyes Rocafuerte,91745,11-06-2004,21,28,0,0
+De Confianza,Jose Isidro,Rojas Martinez,56862,23-05-1991,35,32,3,0
+De Confianza,Martha,Rosete Aguilar,27903,23-08-1994,31,32,3,0
+De Confianza,Karla Pamela,Torres Estrada,95538,23-11-2008,17,26,0,0
+De Confianza,Luis Roberto,Vega Gonzalez,84703,17-03-1987,39,32,0,0
+De Confianza,Graciela,Velasco Herrera,38454,17-07-2011,14,24,0,0
+De Confianza,Saul,Armendariz Sanchez,46080,11-09-1998,27,30,3,0
+De Confianza,Vanessa,Ayala Perea,23741,14-07-1986,39,32,0,0
+De Confianza,Mario,Curiel Fonseca,17343,06-06-2008,17,26,0,0
+De Confianza,Jose Agustin,Garcia Reynoso,95693,04-09-2025,0,0,0,0
+De Confianza,Carlos,Gay Garcia,41616,13-04-1993,33,32,0,0
+De Confianza,Luis Manuel,Gonzalez Coronado,66726,06-08-1996,29,30,3,0
+De Confianza,Marbella Isela,Gonzalez Liano,20682,02-03-1997,29,30,3,0
+De Confianza,Norma,Gonzalez Lopez,15460,24-08-1997,28,30,0,0
+De Confianza,Michel Alexandre,Grutter De La Mora,61846,25-12-2007,18,26,3,0
+De Confianza,Carlos Abraham,Ochoa Moya,27176,12-11-2001,24,28,3,0
+De Confianza,Rocio De Los Angeles,Sandoval Gonzalez,52611,06-04-1998,28,30,3,0
+De Confianza,Juan Pablo,Bernal Uruchurtu,99708,12-06-1993,32,32,0,0
+De Confianza,Jaime Jesus,Carrera Hernandez,23565,20-09-2001,24,28,0,0
+De Confianza,Omar Alberto,Gonzalez Contreras,84774,10-06-2025,0,0,0,0
+De Confianza,Itzel,Mandujano Paulino,55351,03-11-2017,8,22,0,0
+De Confianza,Marina,Manea ,78055,28-02-1986,40,32,3,0
+De Confianza,Nelly,Rivera Yañez,67202,19-06-1991,34,32,3,0
+De Confianza,Andrea Luisa,Aburto Espina,69125,14-03-1993,33,32,0,0
+De Confianza,Mauricio,Aguilar Gonzalez,54942,25-01-2009,17,26,3,0
+De Confianza,Norma Patricia,Alonso Reyes,43526,25-05-2020,6,22,0,0
+De Confianza,David Rodolfo,Amador Alaman,49321,02-03-2018,8,22,0,0
+De Confianza,Martha Ofelia,Cano Rodriguez,90023,22-04-1995,31,32,0,0
+De Confianza,Jhonnatan,Capetillo Ramirez,71735,30-04-1996,30,30,0,0
+De Confianza,Raul,Caudillo Viurquez,43257,18-08-2020,5,20,3,0
+De Confianza,Odin Miguel,Escorza Soria,28509,23-06-2005,20,26,3,0
+De Confianza,Maria Antonieta,Fregoso Miranda,69420,18-10-1986,39,32,0,0
+De Confianza,Ruth Selene,Fuentes Garcia,39148,18-08-2018,7,22,0,0
+De Confianza,Jose De Jesus,Galaviz Casas,71910,30-01-2018,8,22,0,0
+De Confianza,Adrian,Girard Islas,71164,15-11-2010,15,24,0,0
+De Confianza,Ana Laura,Gomez Piña,71144,26-12-2013,12,24,3,0
+De Confianza,Luis Fernando,Gonzalez Elizondo,95768,15-06-2012,13,24,3,0
+Temporal,Joel,Gonzalez Solis,45685,22-09-2025,0,0,8,0
+Temporal,Maria Victoria,Guzman Sanchez,15631,03-04-2025,1,0,7,0
+Temporal,Monica,Hernandez Blas,11577,31-01-2025,1,0,8,0
+Temporal,Lucia Haydee,Herrera Godinez,90695,23-02-2025,1,0,8,0
+Temporal,Marco Arieli,Herrera Valdez,32961,21-03-2025,1,0,8,0
+Temporal,Martha Yanalte,Herrero Quezadas,41969,21-08-2025,0,0,9,0
+Temporal,Luis Felipe,Jimenez Garcia,52687,08-09-2025,0,0,8,0
+Temporal,Miguel,Lopez Flores,81826,11-11-2025,0,0,6,0
+Temporal,Salvador,Lopez Mendoza,82854,18-08-2025,0,0,9,0
+Temporal,Maria Guadalupe,Lucio Gomez Maqueo,97633,06-03-2025,1,0,8,0
+Temporal,Maria Elena,Martinez Gonzalez De La Vega,95343,05-03-2025,1,0,8,0
+Temporal,Rosario,Mata Lopez,59705,24-02-2025,1,0,8,0
+Temporal,Ricardo,Mendez Fragoso,17263,19-04-2025,1,0,7,0
+Temporal,David,Meza Alcantara,82511,01-05-2025,1,0,7,0
+Temporal,Luis,Mondragon Bayona,91389,12-12-2025,0,0,5,0
+Temporal,Jose Alberto,Mondragon Rojas,11213,08-12-2025,0,0,5,0
+Temporal,Gabriela,Murguia Romero,99577,25-11-2025,0,0,6,0
+Temporal,Humberto,Olvera Quezada,72437,26-11-2025,0,0,6,0
+Temporal,Hector,Olvera Vital,43107,15-06-2025,0,0,11,0
+Temporal,Leticia,Pacheco Gasca,93568,15-08-2025,0,0,9,0
+Temporal,Victor Hugo,Piña Sanchez,96709,26-04-2025,1,0,7,0
+Temporal,Martha,Rico Diener,63591,18-05-2025,1,0,7,0
+Temporal,Juan Raul,Rivera Barrera,22558,24-01-2025,1,0,9,0
+Temporal,Irela Del Carmen,Robles Victory,96052,01-03-2025,1,0,8,0
+Temporal,Ignacio Antonio,Rodriguez Hernandez,22848,31-05-2025,0,0,11,0
+Temporal,Gabriela Yaneth,Romo Cordoba,82134,21-06-2025,0,0,11,0
+Temporal,Yukiko Maria Antonieta,Sakurai Kiyono,44494,06-06-2025,0,0,11,0
+Temporal,Irene,Sanchez Gallen,12779,05-02-2025,1,0,8,0
+Temporal,Claudia Andrea,Segal Kischinevzky,69372,29-08-2025,0,0,8,0
+Temporal,Veronica Liliana,Silva Quiroz,83138,23-10-2025,0,0,7,0
+Temporal,Sergio Enrique,Solis Najera,64248,21-11-2025,0,0,6,0
+Temporal,Maria Guadalupe,Soqui Ochoa,38036,18-05-2025,1,0,7,0
+Temporal,Maria Esther,Torres Flores,59080,10-07-2025,0,0,10,0
+Temporal,Rogelio Adolfo,Valdes Garcia,12544,23-05-2025,1,0,7,0
+Temporal,Susana,Valencia Avalos,31313,25-05-2025,1,0,7,0
+Temporal,Jaime,Vazquez Alamilla,25246,14-09-2025,0,0,8,0
+Temporal,Mirna,Villavicencio Torres,17264,28-10-2025,0,0,7,0
+Temporal,Adolfo,Andrade Cetto,46421,24-02-2025,1,0,8,0
+Temporal,Pierre Michel,Bayard ,74422,16-04-2025,1,0,7,0
+Temporal,Rosa Maria,Flores Diaz,54730,06-02-2025,1,0,8,0
+Temporal,Ivonne,Gaspar Aguirre,61659,12-08-2025,0,0,9,0
+Temporal,Josefina,Herrera Santoyo,75259,10-12-2025,0,0,5,0
+Temporal,Paola,Palacios Chavez,20680,15-05-2025,1,0,7,0
+Temporal,Luis David,Hernandez Gonzalez,61494,07-11-2025,0,0,6,0
+Temporal,Jose Roberto,Mejia Reyes,86587,10-11-2025,0,0,6,0
+Temporal,Alicia Mercedes,Perez Ramos,94049,08-09-2025,0,0,8,0
+Temporal,Rodolfo,Rioja Nieto,58808,06-03-2025,1,0,8,0
+Temporal,Cecilia,Robles Mendoza,75918,25-02-2025,1,0,8,0
+Temporal,Maria Del Pilar,Cervantes Jimenez,32907,09-01-2025,1,0,9,0
+Temporal,Consuelo,Garcia Alcantara,96208,10-10-2025,0,0,7,0
+Temporal,Vianey Adalid,Aguirre Y Herrera,13271,18-10-2025,0,0,7,0
+Temporal,Cesar Gabriel,Alanis Merchand,78812,20-02-2025,1,0,8,0
+Temporal,Monica Susana,Amilpas Garcia,39264,17-04-2025,1,0,7,0
+Temporal,Leticia Amalia,Arroyo Pelaez,86805,08-05-2025,1,0,7,0
+Temporal,Christian Amaury,Ascensio Martinez,84119,02-04-2025,1,0,7,0
+Temporal,Andres,Barrios Medellin,37404,25-08-2025,0,0,9,0
+Temporal,Jessica Lucia,Callado Francisco,64476,30-12-2025,0,0,4,0
+Temporal,Gabriel,Campuzano Paniagua,58011,03-09-2025,0,0,8,0
+Temporal,Yessica Paulina,Cano Santander,80184,18-05-2025,1,0,7,0
+Temporal,Velia Marina,Carral Torres,26385,15-07-2025,0,0,10,0
+Temporal,Alejandro,Chanona Burguete,37308,26-02-2025,1,0,8,0
+Temporal,Laura,Conde Olivares,66702,26-04-2025,1,0,7,0
+Temporal,Amelia,Coria Farfan,89887,07-07-2025,0,0,10,0
+Temporal,Carlos,Correa Escajadillo,43288,14-05-2025,1,0,7,0
+Temporal,Alexa,Cortez Hernandez,75789,04-03-2025,1,0,8,0
+Temporal,Luz Maria,Cruz Parcero,86611,03-06-2025,0,0,11,0
+Temporal,Omar,De La Rosa Lopez,48464,21-07-2025,0,0,10,0
+Temporal,Erik,Del Angel Landeros,48319,11-04-2025,1,0,7,0
+Temporal,Marcos Vinicio,Flores Pacheco,53802,09-10-2025,0,0,7,0
+Temporal,Angeles Rubi,Fuentes Perez,66635,18-10-2025,0,0,7,0
+Temporal,Gabriela,Garcia Salido,62691,20-11-2025,0,0,6,0
+Temporal,Ilan Edwin,Garnett Ruiz,63936,21-03-2025,1,0,8,0
+Temporal,Carmina,Gonzalez Altamirano,28052,12-03-2025,1,0,8,0
+Temporal,Aldo,Gonzalez Gutierrez,43685,13-09-2025,0,0,8,0
+Temporal,Graciela,Gonzalez Luciano,27646,27-07-2025,0,0,10,0
+Temporal,Leonor Alejandra,Gonzalez Nava,65006,08-04-2025,1,0,7,0
+Temporal,Michelle Pamela,Guevara Martinez,40589,02-07-2025,0,0,10,0
+Temporal,Claudia Lizbeth,Hernandez Diaz,43880,08-11-2025,0,0,6,0
+Temporal,Leydi,Herrera Loyo,82245,02-12-2025,0,0,5,0
+Temporal,Candy Angelica,Hurtado Hernandez,47397,29-01-2025,1,0,8,0
+Temporal,Frida Erika,Jacobo Herrera,27801,25-09-2025,0,0,8,0
+Temporal,Hilda Adriana Arlette,Jimenez Garcia,90081,30-08-2025,0,0,8,0
+Temporal,Hector Geovanni,Jose Dominguez,51365,11-04-2025,1,0,7,0
+Temporal,Eduardo,Leal Hernandez,18515,23-07-2025,0,0,10,0
+Temporal,Hector Alfredo,Lemus Pagaza,79415,04-05-2025,1,0,7,0
+Temporal,Griselda,Lizcano Alvarez,98518,14-09-2025,0,0,8,0
+Temporal,Marco Antonio,Lopategui Torres,42187,31-10-2025,0,0,6,0
+Temporal,Natalia Mercedes,Lopez Frias,41529,03-01-2025,1,0,9,0
+Temporal,Fabiola,Maliachi Villasana,28718,17-07-2025,0,0,10,0
+Temporal,Edgar Brian,Maqueda Trujillo,37700,15-11-2025,0,0,6,0
+Temporal,Jorge Federico,Marquez Muñoz,24056,09-05-2025,1,0,7,0
+Temporal,Narda Andrea,Martinez Gutierrez,36999,29-01-2025,1,0,8,0
+Temporal,Eric Huetzalin,Martinez Jacinto,11311,12-09-2025,0,0,8,0
+Temporal,Miguel Samuel,Mendoza Gonzalez,54227,27-09-2025,0,0,8,0
+Temporal,Rosa,Merlin Rodriguez,93890,21-03-2025,1,0,8,0
+Temporal,Emma Margarita,Meza Zuñiga,78130,22-04-2025,1,0,7,0
+Temporal,Berenice,Montiel Gallegos,52883,30-08-2025,0,0,8,0
+Temporal,Luis Antonio,Montiel Nolasco,82582,20-06-2025,0,0,11,0
+Temporal,Antonio,Morales Flores,43855,27-04-2025,1,0,7,0
+Temporal,Damaso,Morales Ramirez,55562,15-08-2025,0,0,9,0
+Temporal,Maria De Lourdes,Moreno Yomoguita,53211,19-02-2025,1,0,8,0
+Temporal,Miguel Angel,Muñoz Munguia,72199,20-09-2025,0,0,8,0
+Temporal,Erika Dayanara,Ochoa Lima,23098,30-12-2025,0,0,4,0
+Temporal,Antulio,Ontiveros Laguna,96844,24-03-2025,1,0,8,0
+Temporal,Alma Rosa,Ordoñez Roman,59392,25-02-2025,1,0,8,0
+Temporal,Daniel,Ortega Carmona,44719,06-12-2025,0,0,5,0
+Temporal,Griselda,Ortega Reyes,26495,27-11-2025,0,0,6,0
+Temporal,Rosa Aurora,Osorio Orozco,52170,17-03-2025,1,0,8,0
+Temporal,Debanhi Abril,Palacios Mendoza,32495,04-05-2025,1,0,7,0
+Temporal,Ana Laura,Perez Aparicio,35894,27-04-2025,1,0,7,0
+Temporal,Favio Francisco,Perez Lopez,61367,24-11-2025,0,0,6,0
+Temporal,Cristina Pamela,Pigeon Yela,40660,24-12-2025,0,0,5,0
+Temporal,Maria De Lourdes,Resendiz Martinez,41160,22-03-2025,1,0,8,0
+Temporal,Roberto Carlos,Rivera Mata,32141,25-03-2025,1,0,8,0
+Temporal,Juan Pablo,Romero Roisin,11097,02-06-2025,0,0,11,0
+Temporal,Marycarmen,Rubalcava Oliveros,63022,21-10-2025,0,0,7,0
+Temporal,Carlos Luis,Sanchez Y Sanchez,46958,13-07-2025,0,0,10,0
+Temporal,Berenice,Santos Tapia,23694,14-05-2025,1,0,7,0
+Temporal,Antonio,Sierra Garcia,21718,13-04-2025,1,0,7,0
+Temporal,Guadalupe Georgina,Sosa Hernandez,19345,05-08-2025,0,0,9,0
+Temporal,Leticia,Suastegui Cervantes,45413,19-08-2025,0,0,9,0
+Temporal,Antonio,Tercero Perez,23863,26-06-2025,0,0,11,0
+Temporal,Leticia,Valdes Bernal,24548,23-11-2025,0,0,6,0
+Temporal,Ilani Yaret,Valencia Diaz,52127,28-01-2025,1,0,9,0
+Temporal,Guadalupe Herlinda,Valverde Uribe,35480,26-10-2025,0,0,7,0
+Temporal,Francisco,Vidal Velazquez,98758,30-11-2025,0,0,5,0
+Temporal,Maria Del Pilar,Zendejas Garcia,77254,03-05-2025,1,0,7,0
+Temporal,Jaqueline,Avellaneda Prado,20465,27-01-2025,1,0,9,0
+Temporal,Omar,Baez Caballero,49063,25-07-2025,0,0,10,0
+Temporal,Maritza Eridania,Espejel Pineda,63709,30-12-2025,0,0,4,0
+Temporal,Alejandra,Garcia Cruz,68653,22-07-2025,0,0,10,0
+Temporal,Irais Dolores,Garcia Jacales,22428,26-09-2025,0,0,8,0
+Temporal,Martha,Guzman ,17375,24-09-2025,0,0,8,0
+Temporal,Laura,Hernandez Arteaga,98537,05-07-2025,0,0,10,0
+Temporal,Katya Itzel,Hernandez Zavala,96627,12-09-2025,0,0,8,0
+Temporal,Marianna De Carmen,Jaramillo Aranza,33336,15-04-2025,1,0,7,0
+Temporal,Veronica Renata,Lopez Najera,12362,11-07-2025,0,0,10,0
+Temporal,Atzin Lissete,Morales Martinez,85852,28-12-2025,0,0,5,0
+Temporal,Alejandra Anahi,Santander Guerrero,73243,31-03-2025,1,0,7,0
+Temporal,Alma Imelda,Iglesias Gonzalez,11179,16-03-2025,1,0,8,0
+Temporal,Maria Teresa,Alvarez Martin,45863,22-03-2025,1,0,8,0
+Temporal,Maria Del Pilar Elizabeth,Flores Ramirez,95253,09-12-2025,0,0,5,0
+Temporal,Daniel Arturo,Sanchez Diaz,77115,10-06-2025,0,0,11,0
+Temporal,Martha Erika,Trejo Aguilar,89925,14-10-2025,0,0,7,0
+Temporal,Tomas,Aguilar Napoles,10219,31-01-2025,1,0,8,0
+Temporal,David,Alvarez Vicente,65218,27-02-2025,1,0,8,0
+Temporal,Maria Gloria,Arevalo Guerrero,11689,23-05-2025,1,0,7,0
+Temporal,Jose Luis,Arias Negrete,78717,15-02-2025,1,0,8,0
+Temporal,Cecilia,Arias Yelin,71504,18-10-2025,0,0,7,0
+Temporal,Alfonso,Ayala Rico,87420,22-12-2025,0,0,5,0
+Temporal,Felix Fernando,Buendia Mata,63767,22-03-2025,1,0,8,0
+Temporal,Hugo Javier,Buenrostro Aguilar,15756,07-08-2025,0,0,9,0
+Temporal,German Ignacio,Cervantes Gonzalez,79403,27-01-2025,1,0,9,0
+Temporal,Sofia Margarita,Chimal Gonzalez,27863,20-10-2025,0,0,7,0
+Temporal,Alfredo,Corona Cabrera,69440,03-08-2025,0,0,9,0
+Temporal,Jose Hilario,Corona Uscanga,45459,27-08-2025,0,0,9,0
+Temporal,Hugo,Diaz Garcia,50161,15-12-2025,0,0,5,0
+Temporal,Maria De Lourdes,Dominguez Moran,13453,03-07-2025,0,0,10,0
+Temporal,Bernardo Alid,Espinoza Urzua,83042,22-03-2025,1,0,8,0
+Temporal,Jennifer Elein,Esquivel Valdepeña Y Lopez,99673,24-01-2025,1,0,9,0
+Temporal,Beatriz Adriana,Flores Muñoz,36186,19-06-2025,0,0,11,0
+Temporal,Romarico,Fuentes Romero,97720,25-05-2025,1,0,7,0
+Temporal,Gabriel,Galvan Guzman,66910,10-03-2025,1,0,8,0
+Temporal,Alberto,Garcia Pantoja,80040,19-11-2025,0,0,6,0
+Temporal,Adriana,Garcia Vargas,42029,04-03-2025,1,0,8,0
+Temporal,Rogelio,Gaytan Gil,42569,12-08-2025,0,0,9,0
+Temporal,Quetzalli Noemi,Gomez Franco,70845,18-09-2025,0,0,8,0
+Temporal,Norma Angelica,Gonzalez Buendia,47594,24-05-2025,1,0,7,0
+Temporal,Christian Abraham,Gonzalez Zepeda,83891,22-06-2025,0,0,11,0
+Temporal,Gabriel,Guevara Gutierrez,36203,16-10-2025,0,0,7,0
+Temporal,Victor Alejandro,Hernandez Arteaga,70578,27-02-2025,1,0,8,0
+Temporal,Pedro Oscar,Hernandez Camarillo,87657,31-12-2025,0,0,4,0
+Temporal,Monica America,Hernandez Reyes,30742,10-01-2025,1,0,9,0
+Temporal,Jose Maria,Herrera Aguilar,25684,16-11-2025,0,0,6,0
+Temporal,Maria Del Rocio,Huitron Hernandez,14688,13-05-2025,1,0,7,0
+Temporal,Antonio,Leija Hernandez,22371,20-10-2025,0,0,7,0
+Temporal,Carlos,Lobo Sanchez,35241,28-07-2025,0,0,10,0
+Temporal,Jesus,Mata Pacheco,47789,15-12-2025,0,0,5,0
+Temporal,Lourdes,Mata Romero,99707,09-08-2025,0,0,9,0
+Temporal,Jose Ricardo,Mendez Cruz,96473,11-01-2025,1,0,9,0
+Temporal,Marisol,Mendoza Baltazar,42945,24-02-2025,1,0,8,0
+Temporal,Salvador,Meza Badillo,13014,25-10-2025,0,0,7,0
+Temporal,Gabriela,Montero Montiel,56798,22-03-2025,1,0,8,0
+Temporal,Alejandro,Muñoz Estrada,86023,29-03-2025,1,0,7,0
+Temporal,Sergio Rene,Orozco Garcia,99153,18-11-2025,0,0,6,0
+Temporal,Isaias,Reyes Bojorquez,11350,06-07-2025,0,0,10,0
+Temporal,Karen Angelica,Rodea Albaytero,85995,30-11-2025,0,0,5,0
+Temporal,Maria Dolores,Romero Perez,36271,11-08-2025,0,0,9,0
+Temporal,Carlos,Ruiz Diaz,40387,12-06-2025,0,0,11,0
+Temporal,Pablo Cesar,San Miguel Perez,47449,08-12-2025,0,0,5,0
+Temporal,Yuriria,Sanchez Castañeda,27297,19-02-2025,1,0,8,0
+Temporal,Beatriz,Sanchez Osornio,68873,30-11-2025,0,0,5,0
+Temporal,Rodolfo,Solis Vega,95070,02-10-2025,0,0,7,0
+Temporal,Armando,Tome Gonzalez,31947,01-11-2025,0,0,6,0
+Temporal,Patricia,Valencia Aceves,96801,29-03-2025,1,0,7,0
+Temporal,Leon Guillermo,Vazquez Martinez,83677,20-05-2025,1,0,7,0
+Temporal,Israel Vladimir,Villa Garcia,86702,30-08-2025,0,0,8,0
+Temporal,Silvia Berenice,Villamil Rodriguez,55676,20-02-2025,1,0,8,0
+Temporal,Romeo,Vite Lopez,50004,26-05-2025,1,0,7,0
+Temporal,Maria Celina,Gonzalez Goñi,93697,14-02-2025,1,0,8,0
+Temporal,Francisco,Martinez Garcia,66638,20-11-2025,0,0,6,0
+Temporal,Javier Isaac,Osorio Gonzalez,26474,08-02-2025,1,0,8,0
+Temporal,Maria Eugenia,Patiño Navarro,15025,01-10-2025,0,0,7,0
+Temporal,Jorge,Araiza Solano,59167,17-09-2025,0,0,8,0
+Temporal,Cristina,Barajas Rocha,32695,25-12-2025,0,0,5,0
+Temporal,Araceli,Mosqueda Lopez,93212,22-02-2025,1,0,8,0
+Temporal,Juan Luis,Nava Garcia,34234,04-08-2025,0,0,9,0
+Temporal,Marlene Olga,Ramirez Chavero,15560,19-08-2025,0,0,9,0
+Temporal,Mitzi Jacqueline,Gomez Morales,49031,09-07-2025,0,0,10,0
+Temporal,Victor,Godinez Paredes,26027,11-05-2025,1,0,7,0
+Temporal,Adriana,Padilla Morales,63567,05-10-2025,0,0,7,0
+Temporal,Ricardo Alfredo,Varela Juarez,32218,13-11-2025,0,0,6,0
+Temporal,Christian,Aguilar Diaz,97109,09-03-2025,1,0,8,0
+Temporal,Lorena Eleonor,Arredondo Flores,89464,20-09-2025,0,0,8,0
+Temporal,Felipe Arturo,Barajas Aguilar,10362,10-02-2025,1,0,8,0
+Temporal,Roberto Antonio,Cabrera Y Rodriguez,73950,14-11-2025,0,0,6,0
+Temporal,Denisse Paulette,Campuzano Ramos,98479,27-02-2025,1,0,8,0
+Temporal,Angelica Elizabeth,Cuevas Martinez,17998,05-07-2025,0,0,10,0
+Temporal,Saul,Cuevas Pacheco,80994,01-12-2025,0,0,5,0
+Temporal,Maria Guadalupe,Fernandez Ruiz,28876,05-03-2025,1,0,8,0
+Temporal,Francisco Gerardo,Flores Castañon,42557,24-01-2025,1,0,9,0
+Temporal,Ana Isabel,Flores Solano,33841,03-07-2025,0,0,10,0
+Temporal,Ximena Gabriela,Gomez Rosas,88065,22-05-2025,1,0,7,0
+Temporal,Pablo,Gonzalez Gonzalez,65974,16-05-2025,1,0,7,0
+Temporal,Hugo Cesar,Gonzalez Ramirez,41868,01-12-2025,0,0,5,0
+Temporal,Diana Erika,Hernandez Rios,77180,09-05-2025,1,0,7,0
+Temporal,Cesar Miguel Angel,Herrera Cejudo,61855,17-06-2025,0,0,11,0
+Temporal,Rodolfo Uriel,Jimenez Lopez,95665,22-05-2025,1,0,7,0
+Temporal,Alejandra,Juarez Callejas,83170,06-06-2025,0,0,11,0
+Temporal,Luis Manuel,Martinez Buendia,30464,29-11-2025,0,0,5,0
+Temporal,Sarah,Mis Palma Leon,90204,28-08-2025,0,0,9,0
+Temporal,Sergio Eduardo,Mondragon Gomez,82098,15-09-2025,0,0,8,0
+Temporal,Orlando,Montelongo Valencia,36750,01-05-2025,1,0,7,0
+Temporal,Victor Hugo,Perez Hernandez,49168,13-05-2025,1,0,7,0
+Temporal,Fernanda Montserrat,Perez Yañez,14921,15-02-2025,1,0,8,0
+Temporal,Adillaret Aide,Piña Valdes,86198,01-05-2025,1,0,7,0
+Temporal,Sandra Miriam,Popoca Castillo,49057,01-08-2025,0,0,9,0
+Temporal,Rosa Carmen,Rascon Gasca,66944,16-10-2025,0,0,7,0
+Temporal,Claudia,Sanchez Acevedo,58988,16-03-2025,1,0,8,0
+Temporal,Sonia,Venegas Alvarez,64889,21-07-2025,0,0,10,0
+Temporal,Carlos Javier,Verduzco Reina,44819,19-12-2025,0,0,5,0
+Temporal,Miguel Angel,Vidal Gonzalez,10663,25-01-2025,1,0,9,0
+Temporal,Rodrigo,Brito Melgarejo,95783,20-05-2025,1,0,7,0
+Temporal,Leonor,Espinosa Moreno,59040,12-10-2025,0,0,7,0
+Temporal,Graciela Josefina,Garcia Morales,76742,23-06-2025,0,0,11,0
+Temporal,Christopher Arpaur,Pastrana Cortes,83311,23-06-2025,0,0,11,0
+Temporal,Oscar Enrique,Torres Rodriguez,44250,06-05-2025,1,0,7,0
+Temporal,Maria Fernanda,Trejo Pedraya,74854,11-07-2025,0,0,10,0
+Temporal,Jorge Alberto,Lopez Perez,21291,07-03-2025,1,0,8,0
+Temporal,Martha Liliana,Malanche Gomez,51210,11-02-2025,1,0,8,0
+Temporal,Armando,Onofre Martinez,59457,28-12-2025,0,0,5,0
+Temporal,Ricardo Axel,Peralta Aguilar,62090,28-05-2025,1,0,7,0
+Temporal,Luisa Isabel,Santiago Sanchez,67248,22-09-2025,0,0,8,0
+Temporal,Irene Emilia,Trejo Hernandez,20236,10-11-2025,0,0,6,0
+Temporal,Adriana,Alvarez Sanchez,40042,24-03-2025,1,0,8,0
+Temporal,Luis Enrique,Aragon Mijangos,13383,16-03-2025,1,0,8,0
+Temporal,Arturo De Jesus,Astorga De Riquer,71797,25-01-2025,1,0,9,0
+Temporal,Olivia,Baltazar Moreno,25219,12-07-2025,0,0,10,0
+Temporal,Adriana Priscilla,Bautista Jacome,67005,09-11-2025,0,0,6,0
+Temporal,Brenda Karina,Campos Mora,22418,26-09-2025,0,0,8,0
+Temporal,Daniel,Castañeda Garcia,97754,15-03-2025,1,0,8,0
+Temporal,Jorge,Cervantes Cortes,40412,19-09-2025,0,0,8,0
+Temporal,Cinthia,Corona Bucio,66575,30-04-2025,1,0,7,0
+Temporal,Efren,Cruz Hernandez,36381,02-10-2025,0,0,7,0
+Temporal,Luis Hector,Davalos Gonzalez Plata,80240,01-03-2025,1,0,8,0
+Temporal,Daniela,Esquivel Velasco,46515,18-06-2025,0,0,11,0
+Temporal,Susana,Fernandez Salazar,54291,11-09-2025,0,0,8,0
+Temporal,Francisco,Finamori Noriega,57196,30-06-2025,0,0,10,0
+Temporal,Angelica Margarita,Franco Gonzalez,36553,03-09-2025,0,0,8,0
+Temporal,Aurora,Gomez Meza,59342,01-09-2025,0,0,8,0
+Temporal,Andrea Paula,Gonzalez Cornejo,24854,14-04-2025,1,0,7,0
+Temporal,Maria Teresa,Gonzalez Romero,81436,01-07-2025,0,0,10,0
+Temporal,Natividad,Gutierrez Chong,16087,29-08-2025,0,0,8,0
+Temporal,Daniel,Gutierrez Trapaga,67910,16-05-2025,1,0,7,0
+Temporal,Jorge Emiliano,Jimeno Tenorio,11067,15-04-2025,1,0,7,0
+Temporal,Guadalupe,Lopez Robles,55375,21-10-2025,0,0,7,0
+Temporal,Roberto,Machuca Becerra,40750,16-01-2025,1,0,9,0
+Temporal,Sergio Ruben,Maldonado Juarez,71311,04-03-2025,1,0,8,0
+Temporal,Emilio Alberto,Mendez Rios,54034,07-08-2025,0,0,9,0
+Temporal,Monica Adriana,Mendoza Gonzalez,17986,19-02-2025,1,0,8,0
+Temporal,Geovany,Meza Chavero,58483,18-10-2025,0,0,7,0
+Temporal,Marcela,Mijares Lara,36971,09-09-2025,0,0,8,0
+Temporal,Maria De Lourdes,Molina Gutierrez,44082,21-04-2025,1,0,7,0
+Temporal,Kundalini,Muñoz Cervera Aguilar,40960,03-02-2025,1,0,8,0
+Temporal,Nicolas Valentin,Olivos Bonilla,18884,20-03-2025,1,0,8,0
+Temporal,Ines,Parra Aguilar,31054,27-08-2025,0,0,9,0
+Temporal,Hilda Beatriz,Pelayo Marin,53806,13-12-2025,0,0,5,0
+Temporal,Jose Isaac,Perez Hernandez,85377,29-04-2025,1,0,7,0
+Temporal,Ruth,Peza Lopez,85689,23-04-2025,1,0,7,0
+Temporal,Ana Magdalena,Quiroz Marquez,82014,25-11-2025,0,0,6,0
+Temporal,Luis,Ramos Alarcon Marcin,35937,02-02-2025,1,0,8,0
+Temporal,Francisco Eduardo,Rivera Pizano,48754,05-05-2025,1,0,7,0
+Temporal,Juan Carlos,Rodriguez Aguilar,75702,30-05-2025,0,0,11,0
+Temporal,Mary Frances Teresa,Rodriguez Van Gort,93825,07-08-2025,0,0,9,0
+Temporal,Federico Jose,Saracho Lopez,23865,22-10-2025,0,0,7,0
+Temporal,Jose Alfredo,Servin Valdez,16549,23-05-2025,1,0,7,0
+Temporal,Rosa Maria,Solis Cruz,57918,27-07-2025,0,0,10,0
+Temporal,Sandra Lourdes,Torres Martinez,92454,10-12-2025,0,0,5,0
+Temporal,Flavia,Tudela Rivadeneyra,24919,12-09-2025,0,0,8,0
+Temporal,Iona,Weissberg Glazman,89103,18-02-2025,1,0,8,0
+Temporal,Adrian Roberto,Zainos Velazquez,10846,03-08-2025,0,0,9,0
+Temporal,Miguel Alberto,Zapata Claveria,60373,08-01-2025,1,0,9,0
+Temporal,Gerardo,Zavala Sanchez,66529,11-07-2025,0,0,10,0
+Temporal,Antonio,Balderas Cordova,47838,20-05-2025,1,0,7,0
+Temporal,Gonzalo,Mendoza Morfin,80621,02-04-2025,1,0,7,0
+Temporal,Adriana Constanza,Neyra Zendejas,43857,10-10-2025,0,0,7,0
+Temporal,Yaret Carolina,Tortolero Martinez,63553,09-05-2025,1,0,7,0
+Temporal,Alejandra,Castillo Orozco,86768,29-03-2025,1,0,7,0
+Temporal,Victor Manuel,Labra Diaz,11988,10-02-2025,1,0,8,0
+Temporal,Ana Isabel,Tsutsumi Hernandez,10413,14-08-2025,0,0,9,0
+Temporal,Casiano,Aguilar Morales,59084,27-02-2025,1,0,8,0
+Temporal,Eric Antonio,Aguilar Olivares,54473,14-04-2025,1,0,7,0
+Temporal,Zaida Estefania,Alarcon Bernal,16363,21-12-2025,0,0,5,0
+Temporal,Rocio Alejandra,Aldeco Perez,17078,04-12-2025,0,0,5,0
+Temporal,Rocio Gabriela,Alfaro Vega,76462,05-06-2025,0,0,11,0
+Temporal,Marisol,Alfonso Romero,64569,23-03-2025,1,0,8,0
+Temporal,Diego Alonso,Amante Soria,68340,15-06-2025,0,0,11,0
+Temporal,Arturo Bricio,Ambriz Maguey,36706,15-05-2025,1,0,7,0
+Temporal,German Ramon,Arconada Rey,84728,09-09-2025,0,0,8,0
+Temporal,Tanya Itzel,Arteaga Ricci ,56730,28-11-2025,0,0,6,0
+Temporal,Sergio Roberto,Arzamendi Perez,62612,13-01-2025,1,0,9,0
+Temporal,Maria Del Rocio,Avila Nuñez,89055,20-06-2025,0,0,11,0
+Temporal,Angel Leonardo,Bañuelos Saucedo,43881,23-06-2025,0,0,11,0
+Temporal,Ismael Everardo,Barcenas Patiño,72598,15-05-2025,1,0,7,0
+Temporal,Maria Del Rosario,Barragan Paz,97782,05-05-2025,1,0,7,0
+Temporal,Luis Yair,Bautista Blanco,11295,26-12-2025,0,0,5,0
+Temporal,Hortencia,Caballero Lopez,20602,17-05-2025,1,0,7,0
+Temporal,Cesar Armando,Carbajal Peña,85418,14-01-2025,1,0,9,0
+Temporal,Cecilia Teresa,Carmona Tellez,90552,06-03-2025,1,0,8,0
+Temporal,Ana Beatriz,Carrera Aguilar,25207,13-05-2025,1,0,7,0
+Temporal,Serafin,Castañeda Cedeño,79741,27-02-2025,1,0,8,0
+Temporal,Hugo,Castellanos Rosado,59548,02-07-2025,0,0,10,0
+Temporal,Israel,Castro Herrera,58198,24-10-2025,0,0,7,0
+Temporal,Juan Carlos,Cedeño Vazquez,89672,29-09-2025,0,0,7,0
+Temporal,Pablo Bernardo,Cervantes Perez,24542,21-05-2025,1,0,7,0
+Temporal,Hector Miguel,Colin Rodriguez,62706,01-12-2025,0,0,5,0
+Temporal,Jose Carlos,Cortes Garcia,87048,28-10-2025,0,0,7,0
+Temporal,Claudia,Cortes Plancarte,71854,12-11-2025,0,0,6,0
+Temporal,Sergio Carlos,Crail Corzas,37083,30-06-2025,0,0,10,0
+Temporal,Myrna,Cruz Olmedo,47619,14-09-2025,0,0,8,0
+Temporal,Jose Alfonso,Degollado Castillo,38092,09-02-2025,1,0,8,0
+Temporal,Maria De Guadalupe Flor,Diaz De Leon Fernandez De Castro,33979,30-05-2025,0,0,11,0
+Temporal,Isabel,Dominguez Trejo,87202,24-12-2025,0,0,5,0
+Temporal,David,Escobedo Zenil,67939,22-11-2025,0,0,6,0
+Temporal,Adrian,Espinosa Bautista,21710,14-07-2025,0,0,10,0
+Temporal,Kenya Veronica,Espinosa Hurtado,39480,16-10-2025,0,0,7,0
+Temporal,Cesia Esther,Fabela Perez,14680,04-02-2025,1,0,8,0
+Temporal,Adrian,Fernandez Noyola,69402,06-02-2025,1,0,8,0
+Temporal,Amelia Guadalupe,Fiel Rivera,18832,31-01-2025,1,0,8,0
+Temporal,Elizabeth,Fonseca Chavez,66808,02-10-2025,0,0,7,0
+Temporal,Marco Antonio,Fuentes Sanchez,31331,22-07-2025,0,0,10,0
+Temporal,Veronica Hikra,Garcia Casanova,56003,12-05-2025,1,0,7,0
+Temporal,Octavio,Garcia Dominguez,17374,31-01-2025,1,0,8,0
+Temporal,Patricia Eugenia,Garcia Naranjo,50250,13-03-2025,1,0,8,0
+Temporal,Carolina,Garrido Morelos,67109,25-07-2025,0,0,10,0
+Temporal,Jose Benito,Gomez Daza,60661,26-10-2025,0,0,7,0
+Temporal,Juan Manuel,Gomez Gonzalez,11018,19-05-2025,1,0,7,0
+Temporal,Ana Paulina,Gomora Figueroa,71460,09-06-2025,0,0,11,0
+Temporal,Francisco Javier,Granados Villafuerte,45123,29-10-2025,0,0,6,0
+Temporal,Lenin,Guevara Lopez,24475,13-12-2025,0,0,5,0
+Temporal,Maria Del Socorro,Guevara Rodriguez,18459,30-07-2025,0,0,9,0
+Temporal,Roberto,Guzman Gonzalez,63735,15-03-2025,1,0,8,0
+Temporal,Soledad Viridiana,Guzman Herrera,20062,06-12-2025,0,0,5,0
+Temporal,Georgina,Guzman Rangel,40759,27-06-2025,0,0,11,0
+Temporal,Maria Fernanda,Hernandez Delgadillo,71557,07-08-2025,0,0,9,0
+Temporal,Jose Antonio,Hernandez Espriu,30717,25-01-2025,1,0,9,0
+Temporal,Hector,Hernandez Lopez,99441,07-11-2025,0,0,6,0
+Temporal,Roberto,Hernandez Torres,36968,07-05-2025,1,0,7,0
+Temporal,Jose De Jesus,Huezo Casillas,25556,05-10-2025,0,0,7,0
+Temporal,Fernando,Jaime Enriquez,23451,18-06-2025,0,0,11,0
+Temporal,Miguel Angel,Jaime Vasconcelos,70357,11-02-2025,1,0,8,0
+Temporal,Francisco Xavier,Jimarez Rodriguez,72780,08-06-2025,0,0,11,0
+Temporal,Aldo,Jimenez Arteaga,42157,24-09-2025,0,0,8,0
+Temporal,Adriana Yoloxochil,Jimenez Rodriguez,45825,04-11-2025,0,0,6,0
+Temporal,David Francisco,Jimenez Roman,76232,25-06-2025,0,0,11,0
+Temporal,Mayverena,Jurado Pineda,87060,17-12-2025,0,0,5,0
+Temporal,Yahve Abdul,Ledezma Rubio,89981,05-03-2025,1,0,8,0
+Temporal,Norma,Legorreta Linares,92253,19-07-2025,0,0,10,0
+Temporal,Maria Lourdes Ignacia,Leon Martinez,86480,26-02-2025,1,0,8,0
+Temporal,Gabriel,Lopez Dominguez,83271,07-02-2025,1,0,8,0
+Temporal,Fernando,Lopez Romero,77592,07-04-2025,1,0,7,0
+Temporal,Edgar Raymundo,Lopez Tellez,76467,07-11-2025,0,0,6,0
+Temporal,Claudia,Loreto Miranda,51290,04-04-2025,1,0,7,0
+Temporal,M Del Carmen,Maldonado Susano,48180,26-11-2025,0,0,6,0
+Temporal,Javier,Mancera Alejandrez,92068,03-09-2025,0,0,8,0
+Temporal,Maria Del Carmen,Marquez Abarca,41842,25-04-2025,1,0,7,0
+Temporal,Raquel,Martinez Avalos,40835,26-10-2025,0,0,7,0
+Temporal,Hector,Martinez Bojorquez,84595,16-04-2025,1,0,7,0
+Temporal,Berenice Anell,Martinez Cabañas,93862,01-01-2025,1,0,9,0
+Temporal,Wendy Estefannie,Martinez Ferrusca,35442,07-10-2025,0,0,7,0
+Temporal,Alejandro,Maya Franco,44339,28-12-2025,0,0,5,0
+Temporal,Veronica Alejandra,Mejia Lechuga,49123,27-05-2025,1,0,7,0
+Temporal,Joshimar,Mendivil Luna,61961,12-08-2025,0,0,9,0
+Temporal,Antonio,Miralles Escobar,80203,02-12-2025,0,0,5,0
+Temporal,Lizbeth Iris,Moreno Aldana,89235,07-09-2025,0,0,8,0
+Temporal,Luis Eduardo,Moreno Araujo,51219,15-07-2025,0,0,10,0
+Temporal,Yesica Maria,Mulia Aguilar,42102,11-03-2025,1,0,8,0
+Temporal,Marco Antonio,Negrete Villanueva,71593,06-03-2025,1,0,8,0
+Temporal,Griselda,Nuñez Nuñez,70751,28-09-2025,0,0,8,0
+Temporal,Norma Angelica,Ocampo Mendoza,56383,05-11-2025,0,0,6,0
+Temporal,Arturo,Olvera Gomez,91170,27-04-2025,1,0,7,0
+Temporal,Alvaro Jorge,Ortiz Fernandez,78374,21-05-2025,1,0,7,0
+Temporal,Florencia Celic,Pacheco Arciniega,26662,14-06-2025,0,0,11,0
+Temporal,Laura Marcela,Palafox Villaran,25528,14-07-2025,0,0,10,0
+Temporal,Ulises Martin,Peñuelas Rivas,46149,02-04-2025,1,0,7,0
+Temporal,Maria Elena,Perea Ramirez,74913,01-08-2025,0,0,9,0
+Temporal,Pablo Roberto,Perez Alcazar,59714,23-11-2025,0,0,6,0
+Temporal,Antonia Del Carmen,Perez Leon,19584,12-08-2025,0,0,9,0
+Temporal,Carlos Alberto,Pineda Figueroa,21491,11-01-2025,1,0,9,0
+Temporal,Alicia,Pineda Ramirez,62792,27-01-2025,1,0,9,0
+Temporal,Diego,Ramirez Romero,79086,11-08-2025,0,0,9,0
+Temporal,Gloria,Ramirez Romero,95023,04-11-2025,0,0,6,0
+Temporal,Victor,Rangel Licea,68940,08-06-2025,0,0,11,0
+Temporal,Thalia Alfonsina,Reyes Pimentel,18838,07-11-2025,0,0,6,0
+Temporal,Adolfo,Reyes Pizano,65661,15-10-2025,0,0,7,0
+Temporal,Edmundo Gabriel,Rocha Cozatl,32398,23-03-2025,1,0,8,0
+Temporal,Luis Gonzalo,Rojas Sanchez,83938,20-07-2025,0,0,10,0
+Temporal,Diego Itzama,Romero Serrano,20951,17-10-2025,0,0,7,0
+Temporal,Javier Alejandro,Rosas Flores,74198,26-03-2025,1,0,8,0
+Temporal,Jose Melesio,Sanchez Huerta,71604,28-07-2025,0,0,10,0
+Temporal,Fernando,Sanchez Rodriguez,22232,04-04-2025,1,0,7,0
+Temporal,Alberto,Sandoval Garcia,19686,23-08-2025,0,0,9,0
+Temporal,Noe,Santillan Piña,39910,23-07-2025,0,0,10,0
+Temporal,Jose Enrique,Santos Jallath,39926,04-08-2025,0,0,9,0
+Temporal,Esther,Segura Perez,56603,01-03-2025,1,0,8,0
+Temporal,Rodrigo Takashi,Sepulveda Hirose,80678,06-11-2025,0,0,6,0
+Temporal,Abigail,Serralde Ruiz,52509,14-11-2025,0,0,6,0
+Temporal,Hilda Reyna,Solis Vivanco,70228,17-01-2025,1,0,9,0
+Temporal,Ruben,Tapia Olvera,36568,05-01-2025,1,0,9,0
+Temporal,Victor Hugo,Tovar Perez,32766,13-07-2025,0,0,10,0
+Temporal,Marcos,Trejo Hernandez,35883,04-07-2025,0,0,10,0
+Temporal,Juan Luis,Umaña Romero,26137,05-01-2025,1,0,9,0
+Temporal,Raul Gilberto,Valdez Navarro,22949,01-06-2025,0,0,11,0
+Temporal,Luis Sergio,Valencia Castro,18486,03-12-2025,0,0,5,0
+Temporal,Jesus,Vallejo Gonzalez,48957,23-03-2025,1,0,8,0
+Temporal,Alejandra,Vargas Espinoza De Los Monteros,84823,13-11-2025,0,0,6,0
+Temporal,Alejandro,Velazquez Mena,61317,20-11-2025,0,0,6,0
+Temporal,Fernando,Velazquez Villegas,17273,01-05-2025,1,0,7,0
+Temporal,Carlos,Vences Espinosa,15270,16-06-2025,0,0,11,0
+Temporal,Paola Judith,Villa Mancilla,89417,12-12-2025,0,0,5,0
+Temporal,Cesar Augusto,Villegas Islas,64016,04-08-2025,0,0,9,0
+Temporal,Antonio,Zepeda Sanchez,90030,12-03-2025,1,0,8,0
+Temporal,Javier,Gomez Castellanos,18552,24-11-2025,0,0,6,0
+Temporal,Aida,Huerta Barrientos,60298,23-11-2025,0,0,6,0
+Temporal,Brisia Tomasa,Jon Serrano,80585,14-02-2025,1,0,8,0
+Temporal,Anabell,Branch Ramos,40939,04-06-2025,0,0,11,0
+Temporal,Nora Jimena,Jarillo Aguilar,42565,25-10-2025,0,0,7,0
+Temporal,Arturo,Lopez Cardiel,11898,16-09-2025,0,0,8,0
+Temporal,Maria Teresa,Martinez Lopez Diaz Mercado,36838,16-10-2025,0,0,7,0
+Temporal,Aurora Maria,Melquiades Gallegos,55045,12-05-2025,1,0,7,0
+Temporal,Luis Fernando,Meza Alvizu,25511,04-03-2025,1,0,8,0
+Temporal,Noe,Perez Tirado,87742,10-12-2025,0,0,5,0
+Temporal,Victor Manuel,Rivera Romay,66548,24-10-2025,0,0,7,0
+Temporal,Martin Roberto,Santa Olalla Calvo,86492,05-07-2025,0,0,10,0
+Temporal,Bernardo,Castillo Hernandez,85205,17-11-2025,0,0,6,0
+Temporal,Javier,Ceballos Olivares,88556,22-07-2025,0,0,10,0
+Temporal,Rafael Guadalupe,Chavez Moreno,80919,27-04-2025,1,0,7,0
+Temporal,Diego,Valadez Rodriguez,76267,08-08-2025,0,0,9,0
+Temporal,Luis Felipe,Abreu Hernandez,13219,04-11-2025,0,0,6,0
+Temporal,Rosa Lizbeth,Abundes Reyes,14798,23-07-2025,0,0,10,0
+Temporal,Monica Beatriz,Aburto Arciniega,55256,17-07-2025,0,0,10,0
+Temporal,Domingo Francisco Javier,Aguilar Medina,33495,04-01-2025,1,0,9,0
+Temporal,Alejandro,Alayola Sansores,40177,04-04-2025,1,0,7,0
+Temporal,Alejandro Leopoldo,Alcaraz Chavez,25062,24-12-2025,0,0,5,0
+Temporal,Simon,Almanza Mendoza,76677,01-05-2025,1,0,7,0
+Temporal,Rogelio,Alvarez Guerrero,18497,04-04-2025,1,0,7,0
+Temporal,Alberto Manuel,Angeles Castellanos,29480,02-11-2025,0,0,6,0
+Temporal,Lilia Aurora,Arevalo Ramirez,13288,16-06-2025,0,0,11,0
+Temporal,Jose Manuel,Arriaga Espinosa,18541,08-08-2025,0,0,9,0
+Temporal,Jorge Armando,Avila Estrada,11706,21-06-2025,0,0,11,0
+Temporal,Diana,Barrera Oviedo,12557,09-11-2025,0,0,6,0
+Temporal,Clara,Bellamy Ortiz,41598,29-10-2025,0,0,6,0
+Temporal,Claudia,Bernardino Ordaz,82508,14-06-2025,0,0,11,0
+Temporal,Ladislao,Blancas Flores,19877,17-11-2025,0,0,6,0
+Temporal,Gabriela,Borrayo Sanchez,55984,12-04-2025,1,0,7,0
+Temporal,Maria Fernanda,Caballero Garcia,84468,16-05-2025,1,0,7,0
+Temporal,Mercedes,Cabello Ruiz,25147,30-01-2025,1,0,8,0
+Temporal,Maurilio,Cabrera Hernandez,59618,11-06-2025,0,0,11,0
+Temporal,Juan Carlos,Cadena Serrano,15771,06-02-2025,1,0,8,0
+Temporal,Javier,Calderon Albor,57147,09-06-2025,0,0,11,0
+Temporal,Silvia,Camargo Montes,20763,30-01-2025,1,0,8,0
+Temporal,Jose Rafael,Campos Padron,42500,08-07-2025,0,0,10,0
+Temporal,Jose Antonio,Cañete Avellaneda,64006,08-04-2025,1,0,7,0
+Temporal,Aaron,Castañeda Ortiz,54573,27-05-2025,1,0,7,0
+Temporal,Jaqueline Yolanda,Castillo Martinez,25140,17-10-2025,0,0,7,0
+Temporal,Amilcar Daniel,Castillo Rayas,58745,26-10-2025,0,0,7,0
+Temporal,Eric,Castillo Velasco,87465,09-05-2025,1,0,7,0
+Temporal,Susana,Castro Obregon,54295,05-10-2025,0,0,7,0
+Temporal,Antonio,Cerritos ,11022,01-06-2025,0,0,11,0
+Temporal,Pedro,Colio Martinez,75631,07-01-2025,1,0,9,0
+Temporal,Isaac,Contreras Carrillo,64891,27-04-2025,1,0,7,0
+Temporal,Karen Paola,Corona Menez,95021,25-01-2025,1,0,9,0
+Temporal,Jacqueline,Cortes Morelos,37117,01-12-2025,0,0,5,0
+Temporal,Javier,Crescencio Hernandez,43702,07-09-2025,0,0,8,0
+Temporal,Maria Esther,Cruz Ortega,36411,14-02-2025,1,0,8,0
+Temporal,Carlos,D Hyver De Las Deses De Juillac Y Wiechers,42955,25-09-2025,0,0,8,0
+Temporal,Martin,De Jesus Jimenez,73306,27-06-2025,0,0,11,0
+Temporal,Juan Luis,Del Valle Rios,14117,29-06-2025,0,0,10,0
+Temporal,Nuria,Diaz San Juan,97735,29-01-2025,1,0,8,0
+Temporal,Francisco Javier,Duarte Rodriguez,50507,15-08-2025,0,0,9,0
+De Confianza,Jesús,Martínez Lopez,99882,28-04-2026,0,0,0,0
