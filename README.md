@@ -26,7 +26,7 @@ Welcome! I am an undergraduate student in **Applied Mathematics** at the **Natio
 * **Tools:** Linear algebra, graph theory, technical writing (`PDF`).
 * **Key Takeaways:** Translating network and relational structures into matrix form to analyze their properties formally.
 
-### 5. [Construction of the Rational Numbers](./ConstrucciónRacionales_ProyectoReposiciónÁlgebraII.pdf)
+### 5. [Construction of the Rational Numbers]([./ConstrucciónRacionales_ProyectoReposiciónÁlgebraII.pdf](https://github.com/sperear28/applied-math-portfolio/blob/main/Construccio%CC%81nRacionales_ProyectoReposicio%CC%81nA%CC%81lgebraII.pdf))
 * **Objective:** Present a rigorous, proof-based construction of the rational numbers ($\mathbb{Q}$) from the integers ($\mathbb{Z}$).
 * **Tools:** Equivalence relations, algebraic structures, formal proof-writing (`PDF`).
 * **Key Takeaways:** Strengthening abstract mathematical reasoning, precision in definitions, and formal proof construction.
