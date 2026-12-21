@@ -1,0 +1,20 @@
+PROYECTO METRO CDMX
+Unas cuantas instrucciones para orientar (Nomas por si acaso).
+1. Crear una base nueva.
+2. Ejecutar ddl_metro.sql.
+3. Ejecutar dml_metro.sql.
+4. Ejecutar las consultas a) a v) de dql_metro.sql por separado, seleccionando cada bloque. 
+5. Hacer un respaldo antes de w), x), y), ya que cambian datos. Ejecutar cada inciso una sola vez, pues se modifican los datos guardados. Para y), seleccionar todo el bloque desde begin hasta el select final. Las tres operaciones usan returning para mostrar las filas modificadas.
+
+Poblamiento: 12 líneas, 195 relaciones línea-estación, 163 estaciones físicas (transbordos unificados), 387 trenes, 1000 conductores, 2000 teléfonos, 815 accesos, 60 hangares, 4 tipos de servicio, 32 conexiones, 3024 reservaciones, 11925 asignaciones.
+
+Todo dato con el que se pobló la base de datos es un mero ejemplo. Se usó Python y Faker es_MX con semilla 42. Catálogo de referencia: https://www.metro.cdmx.gob.mx/la-red y https://metro.cdmx.gob.mx/operacion/cifras-de-operacion.
+
+A/B se codifican 10/11, pero se excluyen de las consultas de líneas pares/impares. 
+
+La edad y el estado se consideran en la fecha 12/12/2026. FechaFin es exclusiva, null significa periodo vigente. Se conserva la línea de adscripción durante reparación. En f), se usa el último tren conducido como aproximación a asignación vigente.
+
+Turnos M/V/N. Los nuevos trenes reciben un hangar en la misma transacción. Los límites de 30 tuplas no aplican literalmente a a) (12 líneas), v) (3 marcas en los datos) ni y) (20 trenes); no se duplican filas. El año de fabricación sirve de aproximación a años de servicio. 
+
+
+
