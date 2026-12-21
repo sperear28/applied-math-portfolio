@@ -11,7 +11,7 @@ Welcome! I am an undergraduate student in **Applied Mathematics** at the **Natio
 * **Tools:** Python (data cleaning, analysis, and visualization).
 * **Key Takeaways:** Handling real-world messy datasets, structuring data workflows, and translating quantitative findings into clear insights.
 
-### 2. [Linear Approximation & Mathematical Modeling][([[./Optimización](https://github.com/sperear28/applied-math-portfolio/tree/main/Optimizacio%CC%81n)](https://github.com/sperear28/applied-math-portfolio/tree/main/Optimizacio%CC%81n))](https://github.com/sperear28/applied-math-portfolio/tree/main/Optimizacio%CC%81n)
+### 2. [Linear Approximation & Mathematical Modeling]([([[./Optimización](https://github.com/sperear28/applied-math-portfolio/tree/main/Optimizacio%CC%81n)](https://github.com/sperear28/applied-math-portfolio/tree/main/Optimizacio%CC%81n))](https://github.com/sperear28/applied-math-portfolio/tree/main/Optimizacio%CC%81n))
 * **Objective:** Develop and evaluate linear approximation models for real-world data as part of the Mathematical Modeling Workshop.
 * **Tools:** MATLAB, numerical analysis, technical reporting.
 * **Key Takeaways:** Formulating mathematical models from empirical problems, evaluating approximation errors, and documenting methodology rigorously.
