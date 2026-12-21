@@ -21,7 +21,7 @@ Welcome! I am an undergraduate student in **Applied Mathematics** at the **Natio
 * **Tools:** Java (structured/object-oriented programming). *(Ajusta el lenguaje si usaste otro)*
 * **Key Takeaways:** Algorithmic problem-solving, modular code design, and managing program state and user inputs.
 
-### 4. [Graphs and Matrices: Applications](./Proyecto Álgebra (2).pdf)
+### 4. [Graphs and Matrices: Applications]([./Proyecto Álgebra (2).pdf](https://github.com/sperear28/applied-math-portfolio/blob/main/Proyecto%20A%CC%81lgebra%20(2).pdf))
 * **Objective:** Explore matrix representations of graphs and their applications to discrete mathematical modeling.
 * **Tools:** Linear algebra, graph theory, technical writing (`PDF`).
 * **Key Takeaways:** Translating network and relational structures into matrix form to analyze their properties formally.
